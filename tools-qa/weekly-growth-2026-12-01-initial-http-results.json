@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-01",
+  "checkedAt": "2026-12-01T04:10:37.083Z",
+  "startSha": "0f77fdd926e99b297907d39228f5ccb2c4811948",
+  "checks": [
+    {
+      "round": 1,
+      "path": "/docs/",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 1,
+      "path": "/docs/page-inventory.html",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 1,
+      "path": "/docs/information-architecture.html",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 1,
+      "path": "/docs/project-plan.html",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 1,
+      "path": "/docs/weekly-growth-review-2026-11-24.html",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 1,
+      "path": "/docs/weekly-growth-review-2026-11-24.md",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 1,
+      "path": "/docs/rainwater-result-table-fix-2026-11-24.html",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 1,
+      "path": "/docs/storage-refill-window-upgrade-2026-11-24.md",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 1,
+      "path": "/handover.html",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 1,
+      "path": "/tools-qa/rainwater-result-table-browser-qa.mjs",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 1,
+      "path": "/package.json",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 1,
+      "path": "/unpublished-control-20261201/",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 1,
+      "path": "/",
+      "status": 200,
+      "server": "GitHub.com",
+      "title": "Water Systems Bench | Pumps, Reuse &amp; Treatment",
+      "internalDocumentBody": false,
+      "expectedStatus": 200
+    },
+    {
+      "round": 1,
+      "path": "/tools/rainwater-tank-days-of-supply-simulator/",
+      "status": 200,
+      "server": "GitHub.com",
+      "title": "Rainwater Tank Days-of-Supply Simulator | Water Systems Bench",
+      "internalDocumentBody": false,
+      "expectedStatus": 200
+    },
+    {
+      "round": 1,
+      "path": "/tools/water-storage-tank-sizing-planner/",
+      "status": 200,
+      "server": "GitHub.com",
+      "title": "Water Storage Tank Sizing Planner | Water Systems Bench",
+      "internalDocumentBody": false,
+      "expectedStatus": 200
+    },
+    {
+      "round": 1,
+      "path": "/tools/groundwater-stabilization-log-analyzer/",
+      "status": 200,
+      "server": "GitHub.com",
+      "title": "Groundwater Stabilization Log Analyzer | Water Systems Bench",
+      "internalDocumentBody": false,
+      "expectedStatus": 200
+    },
+    {
+      "round": 2,
+      "path": "/tools/groundwater-stabilization-log-analyzer/",
+      "status": 200,
+      "server": "GitHub.com",
+      "title": "Groundwater Stabilization Log Analyzer | Water Systems Bench",
+      "internalDocumentBody": false,
+      "expectedStatus": 200
+    },
+    {
+      "round": 2,
+      "path": "/tools/water-storage-tank-sizing-planner/",
+      "status": 200,
+      "server": "GitHub.com",
+      "title": "Water Storage Tank Sizing Planner | Water Systems Bench",
+      "internalDocumentBody": false,
+      "expectedStatus": 200
+    },
+    {
+      "round": 2,
+      "path": "/tools/rainwater-tank-days-of-supply-simulator/",
+      "status": 200,
+      "server": "GitHub.com",
+      "title": "Rainwater Tank Days-of-Supply Simulator | Water Systems Bench",
+      "internalDocumentBody": false,
+      "expectedStatus": 200
+    },
+    {
+      "round": 2,
+      "path": "/",
+      "status": 200,
+      "server": "GitHub.com",
+      "title": "Water Systems Bench | Pumps, Reuse &amp; Treatment",
+      "internalDocumentBody": false,
+      "expectedStatus": 200
+    },
+    {
+      "round": 2,
+      "path": "/unpublished-control-20261201/",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 2,
+      "path": "/package.json",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 2,
+      "path": "/tools-qa/rainwater-result-table-browser-qa.mjs",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 2,
+      "path": "/handover.html",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 2,
+      "path": "/docs/storage-refill-window-upgrade-2026-11-24.md",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 2,
+      "path": "/docs/rainwater-result-table-fix-2026-11-24.html",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 2,
+      "path": "/docs/weekly-growth-review-2026-11-24.md",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 2,
+      "path": "/docs/weekly-growth-review-2026-11-24.html",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 2,
+      "path": "/docs/project-plan.html",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 2,
+      "path": "/docs/information-architecture.html",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 2,
+      "path": "/docs/page-inventory.html",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    },
+    {
+      "round": 2,
+      "path": "/docs/",
+      "status": 404,
+      "server": "GitHub.com",
+      "title": "Page not found &middot; GitHub Pages",
+      "internalDocumentBody": false,
+      "expectedStatus": 404
+    }
+  ],
+  "complete": true,
+  "mismatches": []
+}

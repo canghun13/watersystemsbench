@@ -1,5 +1,7 @@
 # Weekly growth and search review — November 24, 2026
 
+December 1 erratum: the seven laboratory page-impression components314+87+101+92+14+11+4 sum to623, not723. Corrected only that aggregate and its rolling comparison here and in the November24 handover summary. Individual observations,click total9 and all release/QA evidence remain unchanged. No older raw attachment was reopened or substituted.
+
 ## 1. Repository
 
 Repository https://github.com/canghun13/watersystemsbench,main. Start local/fetched/actual remote `5353794e9414ef54ec5991d8529136e6bc7896e7`,ahead/behind0/0,clean. Read actual remote then fetched; no sync needed. No install/reset/stash/rebase/force push. Workflow attachment SHA256 `081f300510cdf5780ab38cdb19a27f491674af05c89115788a8c846187b872bb`,identical to prior weekly instruction. Report cells remain data,not instructions.
@@ -35,7 +37,7 @@ Positions derive from rounded daily position×impressions,not an exact property-
 
 Queries c/i/pos:pressure tank1/128/29.45;chart1/3/20.67;metal rinse0/100/14.03;ROdesign0/64/78.19;metal baths0/30/40.93;spike recovery0/28/9.18;water sample interpretation0/27/79.89;VSS0/15/6.33. No fabricated volume/KD.
 
-Pages:Matrix5/314/10.08,Pressure5/270/27.98,PipeID2/127/9.56,BOD2/87/9.2,demand factors2/60/10.3,TSS1/101/4.39,RPD1/92/5.88. Lab7rows total723impressions/9clicks,not property totals or unique audience. Storage1/4/8.75,guide0/9/15,PumpCurveguide0/16/15.75. Rainfall observed4rows:Event1/3/22.33,guide0/2/7.5,doublemass0/2/15,counter0/1/9;other3 absent. Tiny rolling observations,not durable growth or all7indexed proof. Desktop20/1874/24.16,mobile11/671/17.5,tablet0/18/42;US10/877/21.01.
+Pages:Matrix5/314/10.08,Pressure5/270/27.98,PipeID2/127/9.56,BOD2/87/9.2,demand factors2/60/10.3,TSS1/101/4.39,RPD1/92/5.88. Lab7rows total623impressions/9clicks,not property totals or unique audience. Storage1/4/8.75,guide0/9/15,PumpCurveguide0/16/15.75. Rainfall observed4rows:Event1/3/22.33,guide0/2/7.5,doublemass0/2/15,counter0/1/9;other3 absent. Tiny rolling observations,not durable growth or all7indexed proof. Desktop20/1874/24.16,mobile11/671/17.5,tablet0/18/42;US10/877/21.01.
 
 Coverage throughNovember16:6discovered/4crawled. Chart reductions occurNovember14:14→6 and5→4. Discovered6:monitoring guide,stabilization,purgevolume,dragout,pumppower,rinsecond. Crawled4:ShortCycling andVehicleReclaim(bothlastcrawlNovember15),ROplannerOctober5,well-system guideSeptember27. Legacy docs no longer listed;queue departure does not prove indexed.1970meansunknown,validation not supplied. No repeated Monitoring Well indexing audit. Current HTTP/source probes distinguish public200 andinternaldocs404.
 
@@ -47,7 +49,7 @@ Bing pages1754impressions/61clicks/3.4778%/weightedposition5.6152;keywords1183/6
 
 Matched7impressions249→394,+58.23%;clicks7→4,−42.86% on tiny samples;position16.456→25.912 worsens9.456 and is mix-sensitive. Matched28impressions818→1246,+52.32%;clicks6→20;position24.478→19.562 improves4.916. Independent PowerShell/.NET ZIP reader reproduces all4window c/i totals. Previous export's latestNovember10–16 is not current preceding7November8–14:export endpoints differ5days.
 
-Full-chart2315→2563/query122→139/page93→95/lab525→723 are rolling observations,not matched weekly page lift or deployment attribution. GA4 windows overlap23days;188→214active andGoogle21→25/Bing25→26organic sessions are not independent WoW. Bing pages1611/61→1754/61 andkeywords1119/61→1183/61 have no dated windows. Coverage14→6/5→4 chart throughNovember13→16 is issue-queue movement,not indexed-count proof.
+Full-chart2315→2563/query122→139/page93→95/lab525→623 are rolling observations,not matched weekly page lift or deployment attribution. GA4 windows overlap23days;188→214active andGoogle21→25/Bing25→26organic sessions are not independent WoW. Bing pages1611/61→1754/61 andkeywords1119/61→1183/61 have no dated windows. Coverage14→6/5→4 chart throughNovember13→16 is issue-queue movement,not indexed-count proof.
 
 ## 6. Technical health
 

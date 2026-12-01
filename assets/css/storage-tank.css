@@ -1,0 +1,20 @@
+/* Loaded only by the Storage Planner. Shared styles remain unchanged. */
+[data-tool-form="storage-tank"] .field[hidden] { display: none; }
+.storage-mode { margin-block: 1rem; }
+.result-panel, .result-report, .storage-record { min-width: 0; }
+.result-report { overflow-wrap: anywhere; }
+.storage-record dl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .7fr); gap: .5rem 1rem; font-size: .8rem; }
+.storage-record dt { font-weight: 700; }
+.storage-record dd { margin: 0; }
+@media (min-width: 561px) {
+  [data-tool-form="storage-tank"] .field-grid > .field > label { min-height: 2.7em; }
+}
+@media print {
+  .result-report[hidden], .result-empty, .content-layout { display: none !important; }
+  .tool-layout:not(:has(.result-report:not([hidden]))) { display: none !important; }
+  .hero.compact { display: block; min-height: 0; padding: 0; margin: 0 0 1rem; }
+  .hero.compact h1 { font-size: 24px; line-height: 1.2; max-width: none; }
+  .hero.compact .lede { font-size: 11px; margin: .4rem 0 0; max-width: none; }
+  .hero.compact .hero-note, .hero.compact::after { display: none; }
+  .meta-line { margin: .4rem 0 1rem; }
+}

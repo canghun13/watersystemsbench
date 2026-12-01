@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-01",
+  "checkedAt": "2026-12-01T04:31:40.089Z",
+  "baseline": "0f77fdd926e99b297907d39228f5ccb2c4811948",
+  "expectedRelease": null,
+  "probeDelayMs": 1000,
+  "scope": {
+    "unchangedOtherPublicHtml": 111,
+    "exactHomepageAndFiveBadges": true,
+    "unchangedOtherOldAssets": 38,
+    "soleNewAsset": "assets/css/storage-tank.css",
+    "originalStorageEngineByteIdentical": true,
+    "generatorOnlyTargetObject": true,
+    "onlyTargetSitemapDate": true,
+    "targetTitleH1DescriptionCanonicalPreserved": true,
+    "protectedMachineNavigationFactories": 9,
+    "packageOnlyNewVerification": true
+  },
+  "checks": [],
+  "issues": [],
+  "analyticsExecuted": 0,
+  "complete": true,
+  "productionNotChecked": true
+}

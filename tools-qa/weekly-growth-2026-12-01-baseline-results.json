@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-01",
+  "checkedAt": "2026-12-01T04:12:27.297Z",
+  "analytics": {
+    "intercepted": 4,
+    "completed": 0
+  },
+  "cases": [
+    {
+      "width": 390,
+      "path": "/tools/water-storage-tank-sizing-planner/",
+      "status": 200,
+      "overflow": 0,
+      "reading": "3,200 L",
+      "repeatModes": 0,
+      "months": 0,
+      "editedClears": true
+    },
+    {
+      "width": 390,
+      "path": "/tools/rainwater-tank-days-of-supply-simulator/",
+      "status": 200,
+      "overflow": 0,
+      "reading": "100%",
+      "repeatModes": 0,
+      "months": 12,
+      "editedClears": true
+    },
+    {
+      "width": 1280,
+      "path": "/tools/water-storage-tank-sizing-planner/",
+      "status": 200,
+      "overflow": 0,
+      "reading": "3,200 L",
+      "repeatModes": 0,
+      "months": 0,
+      "editedClears": true
+    },
+    {
+      "width": 1280,
+      "path": "/tools/rainwater-tank-days-of-supply-simulator/",
+      "status": 200,
+      "overflow": 0,
+      "reading": "100%",
+      "repeatModes": 0,
+      "months": 12,
+      "editedClears": true
+    }
+  ],
+  "browser": "158.0.8127.37",
+  "complete": true
+}
