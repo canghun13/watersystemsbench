@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-01",
+  "checkedAt": "2026-12-01T04:37:02.679Z",
+  "baseline": "0f77fdd926e99b297907d39228f5ccb2c4811948",
+  "expectedRelease": "86869ca81c6958cadadcb5cf8e6d5da5c9262541",
+  "probeDelayMs": 1000,
+  "scope": {
+    "unchangedOtherPublicHtml": 111,
+    "exactHomepageAndFiveBadges": true,
+    "unchangedOtherOldAssets": 38,
+    "soleNewAsset": "assets/css/storage-tank.css",
+    "originalStorageEngineByteIdentical": true,
+    "generatorOnlyTargetObject": true,
+    "onlyTargetSitemapDate": true,
+    "targetTitleH1DescriptionCanonicalPreserved": true,
+    "protectedMachineNavigationFactories": 9,
+    "packageOnlyNewVerification": true
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "751c1649c39ada56e1868947d1817dc44c1358a76cef31ad631e70bb20b92f1e",
+      "sourceMatches": true,
+      "canonical": true,
+      "indexPermission": true,
+      "ga4": true
+    },
+    {
+      "path": "/tools/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "00f81a8f3e2054185518a4bf57b1e8dbd333c5db7df1b0d8aed1abc28b4de64b",
+      "sourceMatches": true,
+      "canonical": true,
+      "indexPermission": true,
+      "ga4": true
+    },
+    {
+      "path": "/tools/water-storage-tank-sizing-planner/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "3553bb40e369b459a00b02291b9f043059304c60fa906609988c8212f1a35380",
+      "sourceMatches": true,
+      "canonical": true,
+      "indexPermission": true,
+      "ga4": true
+    },
+    {
+      "path": "/guides/water-storage-demand-outages-refill/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "46cdc7e03a61c37931de5ee9f1f99ef77c7a20cba092c87bde613b36fb7a4183",
+      "sourceMatches": true,
+      "canonical": true,
+      "indexPermission": true,
+      "ga4": true
+    },
+    {
+      "path": "/tools/rainwater-tank-days-of-supply-simulator/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "bb02dab0ceba3e1aa25055a700075c6e627c065fb91218a85d9018c74a4cf55d",
+      "sourceMatches": true,
+      "canonical": true,
+      "indexPermission": true,
+      "ga4": true
+    },
+    {
+      "path": "/tools/pressure-tank-sizing-calculator/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "4112a39bae1de7d128bd1eb1676a97f139971f7d7a9f57aa3382b8bd8e4320f4",
+      "sourceMatches": true,
+      "canonical": true,
+      "indexPermission": true,
+      "ga4": true
+    },
+    {
+      "path": "/tools/total-dynamic-head-calculator/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "21024ba01fbed0668e581c8b48cb67fe68a924329d21a99eb0160364727aca30",
+      "sourceMatches": true,
+      "canonical": true,
+      "indexPermission": true,
+      "ga4": true
+    },
+    {
+      "path": "/tools/tss-vss-gravimetric-calculator/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "5f08e84986aeb5c84fd1da3193235064267aacc30e006d428c133c07a5208d6d",
+      "sourceMatches": true,
+      "canonical": true,
+      "indexPermission": true,
+      "ga4": true
+    },
+    {
+      "path": "/tools/matrix-spike-recovery-calculator/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "d6a0049f6fc20859295974f90ba22714cc2dd8c10518348c5442e0d206f84351",
+      "sourceMatches": true,
+      "canonical": true,
+      "indexPermission": true,
+      "ga4": true
+    },
+    {
+      "path": "/tools/groundwater-stabilization-log-analyzer/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "0119a620d34f4b0669b1dc0fb5358b6f7136ad1856e0c1dd4ae21ac52167dfe5",
+      "sourceMatches": true,
+      "canonical": true,
+      "indexPermission": true,
+      "ga4": true
+    },
+    {
+      "path": "/tools/well-borehole-pump-sizing-planner/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "e874f92e586a30cce6d676f864feb39d35843284669e54ec6a04963cdb587368",
+      "sourceMatches": true,
+      "canonical": true,
+      "indexPermission": true,
+      "ga4": true
+    },
+    {
+      "path": "/systems/wells-storage-rainwater/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "a4a44f1759344a2d18eb67095fab433d6f1a88b11c08e82feec80c697259e128",
+      "sourceMatches": true,
+      "canonical": true,
+      "indexPermission": true,
+      "ga4": true
+    },
+    {
+      "path": "/systems/rainfall-records-gauge-networks/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "6a2b8c8a6a5e99e3f78a2699910fd332fa34141b919a9d6c809144432cac085a",
+      "sourceMatches": true,
+      "canonical": true,
+      "indexPermission": true,
+      "ga4": true
+    },
+    {
+      "path": "/assets/js/tools/storage-tank-sizing.js",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "eef11b0a6cacaad944c410daebba092b7b2d14d3e574db42a2c3a0f20ebf8c2b",
+      "sourceMatches": true
+    },
+    {
+      "path": "/assets/css/storage-tank.css",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "4fa529e892fff1801d08e8580cd16d95b9d6048a796b83ef9a313afef7c4129b",
+      "sourceMatches": true
+    },
+    {
+      "path": "/assets/js/form-utils.js",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "af26e523873bae823205b0dd00888386e9b9e031706fa7da8cf63c8aae4f2cd4",
+      "sourceMatches": true
+    },
+    {
+      "path": "/assets/js/unit-conversions.js",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "2c0eef340c1e51cc090b28859f74618152ac73637a9f421e55e54b0c20716a35",
+      "sourceMatches": true
+    },
+    {
+      "path": "/assets/js/tools/rainwater-simulator.js",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "c785b8efce8b6bc3e18452aac16f583a021eeb70a0e9e3a5b169c0c6f57124b1",
+      "sourceMatches": true
+    },
+    {
+      "path": "/assets/css/calculator.css",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "1c5ebf531433909e4b55c863f321025f8ba6e8fa67ba5978e1d7b99dbede0d09",
+      "sourceMatches": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "18d37ff10cb1774e5eb98e56e40a32ea205563af0d291670b4057b9c8f716259",
+      "sourceMatches": true
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "cd1297b5802fa103eecc971a7640e8b0066ce1385750940c67ad8ed465afdb42",
+      "sourceMatches": true
+    },
+    {
+      "path": "/tools/water-storage-tank-sizing-planner/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "3553bb40e369b459a00b02291b9f043059304c60fa906609988c8212f1a35380"
+    },
+    {
+      "path": "/tools/water-storage-tank-sizing-planner/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "3553bb40e369b459a00b02291b9f043059304c60fa906609988c8212f1a35380"
+    },
+    {
+      "path": "/tools/groundwater-stabilization-log-analyzer/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "0119a620d34f4b0669b1dc0fb5358b6f7136ad1856e0c1dd4ae21ac52167dfe5"
+    },
+    {
+      "path": "/tools/groundwater-stabilization-log-analyzer/",
+      "status": 200,
+      "expectedStatus": 200,
+      "server": "GitHub.com",
+      "sha256": "0119a620d34f4b0669b1dc0fb5358b6f7136ad1856e0c1dd4ae21ac52167dfe5"
+    },
+    {
+      "path": "http://watersystemsbench.com/",
+      "status": 301,
+      "expectedStatus": 301,
+      "server": "GitHub.com",
+      "sha256": "6aaad3365c30c4f8d2504e569527e588d33eeae66dd7045bcfeef7413820db2a"
+    },
+    {
+      "path": "/docs/",
+      "status": 404,
+      "expectedStatus": 404,
+      "server": "GitHub.com",
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+    },
+    {
+      "path": "/docs/page-inventory.html",
+      "status": 404,
+      "expectedStatus": 404,
+      "server": "GitHub.com",
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+    },
+    {
+      "path": "/docs/information-architecture.html",
+      "status": 404,
+      "expectedStatus": 404,
+      "server": "GitHub.com",
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+    },
+    {
+      "path": "/docs/project-plan.html",
+      "status": 404,
+      "expectedStatus": 404,
+      "server": "GitHub.com",
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+    },
+    {
+      "path": "/docs/weekly-growth-review-2026-12-01.html",
+      "status": 404,
+      "expectedStatus": 404,
+      "server": "GitHub.com",
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+    },
+    {
+      "path": "/docs/weekly-growth-review-2026-12-01.md",
+      "status": 404,
+      "expectedStatus": 404,
+      "server": "GitHub.com",
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+    },
+    {
+      "path": "/docs/storage-refill-window-upgrade-2026-12-01.html",
+      "status": 404,
+      "expectedStatus": 404,
+      "server": "GitHub.com",
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+    },
+    {
+      "path": "/docs/storage-refill-window-upgrade-2026-12-01.md",
+      "status": 404,
+      "expectedStatus": 404,
+      "server": "GitHub.com",
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+    },
+    {
+      "path": "/handover.html",
+      "status": 404,
+      "expectedStatus": 404,
+      "server": "GitHub.com",
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+    },
+    {
+      "path": "/tools-qa/storage-refill-window-browser-qa.mjs",
+      "status": 404,
+      "expectedStatus": 404,
+      "server": "GitHub.com",
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+    },
+    {
+      "path": "/package.json",
+      "status": 404,
+      "expectedStatus": 404,
+      "server": "GitHub.com",
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368"
+    }
+  ],
+  "issues": [],
+  "analyticsExecuted": 0,
+  "complete": true
+}

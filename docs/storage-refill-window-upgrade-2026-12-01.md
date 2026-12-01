@@ -30,6 +30,8 @@ If S≥V: recovery=W/netfill (W=0 gives0), requiredusable=W(1+R/100),nominal=req
 
 Bounds after SI conversion in new mode:finite D>0≤1e8,C>0≤365,0≤H≤T,0≤Q≤1e5,R0–200%,0<F≤1,E0–1e8L. Inactive fields hidden/disabled/ignored but retained and converted on unit changes. Reset restores outage/SI/defaultfields; second conversion must work. New mode option disabled script-off. All native edits/mode/unit changes clear report/copy/print until explicit rerun. Copy/print current input record excludes inactive controls,includes units/mode/title/result/canonicalURL/notes. Target CSS hides forms/nav/actions/articles/uncomputed/error packet. No nativeOSprint/PDFpagination claim.
 
+The observed30GPM-for6hours keyword is adjacent peak-pattern evidence,not an intent fully solved by this constant-demand model. No burst-demand/overlap/multiple-window sizing is claimed. Extremely small input magnitudes or nonfinite derived values return numericalprecision errors ratherthan invented zero orInfinity.
+
 ## Independent hand fixtures
 
 - D2400,C1,H8,Q10:V2400,S4800,G16,W1600,net500L/h,recovery3.2h;R20/F.8 =>nominal2400L. Existing1000=>additional1400;existing3000=>0.
@@ -41,3 +43,7 @@ Bounds after SI conversion in new mode:finite D>0≤1e8,C>0≤365,0≤H≤T,0≤
 ## QA and release
 
 Keep912old assertions; add literal new numeric/decision fixtures without computing expected values from production. Dedicated5widths390/768/1024/1280/1440:target default/repeat/weekly/deficit/zero/continuous/existing/units/mode/reset/invalid/recovery/stale/copy/print/script-off/currentrecord;relevant Storageguide,Rainwatercomputed12×5table,pressure,TDH,TSS,stabilization,Finder59/home controls. Native rightmost/keyboard scroll retains November24fix. Actualscreenshots inspected,not geometry-onlyvisualPASS. Sourcehashes stable,console/networkerrors0,exact-six-host Analytics installed before firstnavigation,completed0. Static112,source scope,protectedbadges,one sitemapdate andgeneratorreproducibility. Pushmain/exact-SHA Pages,actualdomain code/source/canonical/bot/redirect/private404 andproduction5widths;handover/finalGitrefs0/0clean. Preserve all503 failures if they recur,do not retry until a luckypass.
+
+## Completed implementation
+
+Implementation`86869ca81c6958cadadcb5cf8e6d5da5c9262541`,exact-SHA Pages46576658398success.109newliteralassertions,1021total;static112/sourcepreservation/generatorreproductionpass. Final-source localandproductioneach90renders/95geometry/5Rainwater12×5tablecases/14screenshots/9stablehashes across5widths,errorlists0,Analyticscompleted0(localserver90blocked,production90blocked). Originaloutage3200/7200preserved;newcycle/deficit/precision/mode/unit/reset/copy/print/script-off/controlscenarios pass. Actualfive-widthrepresentatives and390/1280printinspected,notnativeOS/PDFpagination/full560orfull59browserclaim. Actual-domain37source/index/bot/redirect/boundarychecks pass,including11excluded404. No newtool/URL/cluster. Fullcurrentrelease/Gitrecord:`weekly-growth-review-2026-12-01.md`.

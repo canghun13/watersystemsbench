@@ -1,5 +1,7 @@
 # Storage Tank Planner refill-window contract — November 24, 2026
 
+Historical November24 deferral below is retained. The existing-page job was reassessed andimplemented onDecember1;see `storage-refill-window-upgrade-2026-12-01.md` andtheDecember1weeklyreview for completed release evidence. This doesnot create a newcluster or rewrite the November24 release history.
+
 ## Superseded before release: DEFER to Priority A
 
 The provisional GO below was written before implementation. During its local related-tool matrix, a pre-existing Rainwater Simulator mobile overflow was discovered and then independently reproduced on unchanged production: 390px document overflow34px after calculation, Storage control0px, desktop0px. Under the weekly Priority A rule, the feature was stopped. All provisional Storage runtime/generator/package/sitemap edits and its unshipped dedicated CSS/fixtures/runner were removed using scoped patches. Storage source and generated HTML must equal the starting commit at release. The initial local feature test did not complete its control matrix and is not delivery evidence. No refill-window capability, new fixture total, public review date or GO deployment is claimed this week. Retain the following contract as **deferred design/research only**, not shipped inventory or an exclusion-reconsideration decision. The final selected action is the separate Rainwater table fix contract.
