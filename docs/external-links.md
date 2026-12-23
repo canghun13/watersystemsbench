@@ -44,7 +44,7 @@ PDF는 탭이 오류 제목 없이 열린 것까지만 확인했고 본문은 �
 - <https://www.energy.gov/cmei/femp/estimating-methods-determining-end-use-water-consumption>
 - <https://www.energy.gov/cmei/ito/pump-systems>
 - <https://www.energy.gov/sites/default/files/2023-12/rainwater-harvesting-tool-help-guide.pdf>
-- <https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf> — **직접 확인 필요**: 새로 넣은 링크. 검색 결과로만 확인
+- <https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf>
 - <https://www.energy.gov/sites/prod/files/2020/11/f80/handbook-water-evaluation-tools.pdf>
 - <https://www.epa.gov/ground-water-and-drinking-water/drinking-water-technologies>
 - <https://www.epa.gov/hw-sw846/quality-assurance-qa-quality-control-qc>
