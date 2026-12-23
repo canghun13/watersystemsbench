@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://watersystemsbench.com/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://watersystemsbench.com/tools/</loc><lastmod>2026-10-30</lastmod></url>
+  <url><loc>https://watersystemsbench.com/tools/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/guides/</loc><lastmod>2026-10-30</lastmod></url>
-  <url><loc>https://watersystemsbench.com/reference/</loc><lastmod>2026-10-30</lastmod></url>
+  <url><loc>https://watersystemsbench.com/reference/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/about/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/contact/</loc><lastmod>2026-07-29</lastmod></url>
   <url><loc>https://watersystemsbench.com/privacy/</loc><lastmod>2026-07-29</lastmod></url>
   <url><loc>https://watersystemsbench.com/systems/pumps-pressure-pipe/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://watersystemsbench.com/systems/wells-storage-rainwater/</loc><lastmod>2026-08-08</lastmod></url>
+  <url><loc>https://watersystemsbench.com/systems/wells-storage-rainwater/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/systems/irrigation-sprinklers/</loc><lastmod>2026-08-08</lastmod></url>
-  <url><loc>https://watersystemsbench.com/systems/water-treatment-quality/</loc><lastmod>2026-08-08</lastmod></url>
+  <url><loc>https://watersystemsbench.com/systems/water-treatment-quality/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/systems/greywater-reuse/</loc><lastmod>2026-08-08</lastmod></url>
   <url><loc>https://watersystemsbench.com/systems/vehicle-wash-water-reclaim/</loc><lastmod>2026-08-11</lastmod></url>
   <url><loc>https://watersystemsbench.com/systems/metal-finishing-rinse-water/</loc><lastmod>2026-08-24</lastmod></url>
-  <url><loc>https://watersystemsbench.com/systems/monitoring-well-sampling/</loc><lastmod>2026-08-31</lastmod></url>
+  <url><loc>https://watersystemsbench.com/systems/monitoring-well-sampling/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/tools/total-dynamic-head-calculator/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/tools/pipe-friction-loss-calculator/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/tools/water-pipe-size-velocity-checker/</loc><lastmod>2026-12-23</lastmod></url>
@@ -66,8 +66,10 @@
   <url><loc>https://watersystemsbench.com/tools/reclaim-buffer-tank-simulator/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/tools/spot-free-rinse-ro-production-planner/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/tools/vehicle-wash-reclaim-savings-calculator/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://watersystemsbench.com/tools/pressure-tank-precharge-drawdown-calculator/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://watersystemsbench.com/tools/borehole-pump-hp-to-flow-calculator/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/guides/how-to-size-a-water-pump/</loc><lastmod>2026-07-29</lastmod></url>
-  <url><loc>https://watersystemsbench.com/guides/how-to-read-a-pump-curve/</loc><lastmod>2026-07-29</lastmod></url>
+  <url><loc>https://watersystemsbench.com/guides/how-to-read-a-pump-curve/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/guides/how-to-diagnose-low-water-pressure/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/guides/well-borehole-tube-well-terminology/</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://watersystemsbench.com/guides/complete-well-water-system-planning/</loc><lastmod>2026-07-29</lastmod></url>
@@ -98,6 +100,10 @@
   <url><loc>https://watersystemsbench.com/reference/greywater-source-use-screening/</loc><lastmod>2026-08-08</lastmod></url>
   <url><loc>https://watersystemsbench.com/reference/vehicle-wash-water-stream-map/</loc><lastmod>2026-08-11</lastmod></url>
   <url><loc>https://watersystemsbench.com/reference/groundwater-low-flow-field-parameters/</loc><lastmod>2026-08-31</lastmod></url>
+  <url><loc>https://watersystemsbench.com/reference/pressure-tank-drawdown-chart/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://watersystemsbench.com/reference/well-casing-volume-chart/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://watersystemsbench.com/reference/water-test-report-abbreviations/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://watersystemsbench.com/reference/baffling-factors-contact-time/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/systems/water-laboratory-qa/</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://watersystemsbench.com/tools/bod-seed-correction-bottle-analyzer/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://watersystemsbench.com/tools/tss-vss-gravimetric-calculator/</loc><lastmod>2026-12-23</lastmod></url>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baffling Factors for Disinfection Contact Time</title>
+  <meta name="description" content="Compare EPA, Texas and Pennsylvania baffling factors (T10/T) for clearwells, storage tanks, bladder tanks and pipes, with effective contact time examples.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://watersystemsbench.com/reference/baffling-factors-contact-time/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Water Systems Bench">
+  <meta property="og:title" content="Baffling Factors for Disinfection Contact Time">
+  <meta property="og:description" content="Compare EPA, Texas and Pennsylvania baffling factors (T10/T) for clearwells, storage tanks, bladder tanks and pipes, with effective contact time examples.">
+  <meta property="og:url" content="https://watersystemsbench.com/reference/baffling-factors-contact-time/">
+  <meta property="og:image" content="https://watersystemsbench.com/assets/og.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/content.css">
+
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7FB08YPX7C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7FB08YPX7C');
+</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://watersystemsbench.com/reference/baffling-factors-contact-time/#page","headline":"Baffling Factors for Disinfection Contact Time","name":"Baffling Factors for Disinfection Contact Time","description":"Compare EPA, Texas and Pennsylvania baffling factors (T10/T) for clearwells, storage tanks, bladder tanks and pipes, with effective contact time examples.","url":"https://watersystemsbench.com/reference/baffling-factors-contact-time/","dateModified":"2026-12-23","inLanguage":"en"},{"@type":"BreadcrumbList","@id":"https://watersystemsbench.com/reference/baffling-factors-contact-time/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://watersystemsbench.com/"},{"@type":"ListItem","position":2,"name":"Reference","item":"https://watersystemsbench.com/reference/"},{"@type":"ListItem","position":3,"name":"Baffling Factors for Disinfection Contact Time","item":"https://watersystemsbench.com/reference/baffling-factors-contact-time/"}]}]}</script>
+  <script type="module" src="/assets/js/partials.js"></script>
+  <script type="module" src="/assets/js/main.js"></script>
+
+</head>
+<body>
+  <div data-header-slot></div>
+  <main id="main-content">
+    <div class="page-shell">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/reference/">Reference</a></li><li><span aria-current="page">Baffling Factors for Disinfection Contact Time</span></li></ol></nav>
+      <header class="hero compact"><div><p class="eyebrow">Technical reference</p><h1>Baffling Factors for Disinfection Contact Time</h1><p class="lede">A baffling factor turns the theoretical time water spends in a tank into the time 90% of the water really stays. It is usually the largest unknown in a CT calculation.</p></div><p class="hero-note">Values are provided for transparent preliminary work. Confirm source conditions, product data and project-specific requirements.</p></header><p class="meta-line">Last reviewed: December 23, 2026 · Reference</p><div class="content-layout"><article class="article-body"><h2>EPA general table</h2><div class="table-scroll" role="region" aria-label="EPA baffling factors" tabindex="0" style="--table-min-width: 560px;"><table><thead><tr><th>Condition</th><th>Factor</th><th>What it looks like</th></tr></thead><tbody><tr><td>Unbaffled, mixed flow</td><td>0.1</td><td>No baffles, low length-to-width ratio, fast inlet and outlet flow</td></tr><tr><td>Poor</td><td>0.3</td><td>Unbaffled inlet and outlet, no baffles inside</td></tr><tr><td>Average</td><td>0.5</td><td>Baffled inlet or outlet with some baffles inside</td></tr><tr><td>Superior</td><td>0.7</td><td>Perforated inlet baffle, serpentine or perforated baffles inside, outlet weir</td></tr><tr><td>Perfect, plug flow</td><td>1.0</td><td>Very long and narrow, like a pipeline</td></tr></tbody></table></div>
+<h2>Where states differ</h2><p>Your regulator's own table decides. These two examples show why one description can lead to different factors.</p><div class="table-scroll" role="region" aria-label="State baffling factor comparison" tabindex="0" style="--table-min-width: 620px;"><table><thead><tr><th>Vessel</th><th>Texas (TCEQ RG-559)</th><th>Pennsylvania (DEP)</th></tr></thead><tbody><tr><td>Bladder tank, or one shared inlet and outlet</td><td>Not listed</td><td>0.0</td></tr><tr><td>Typical unbaffled clearwell or tank</td><td>0.1</td><td>0.1</td></tr><tr><td>Unbaffled with diffuser walls or plates</td><td>Not listed</td><td>0.2</td></tr><tr><td>Two unbaffled tanks in series</td><td>0.2</td><td>Not listed</td></tr><tr><td>One or two internal baffles</td><td>0.3</td><td>0.3</td></tr><tr><td>Three or four internal baffles</td><td>0.5</td><td>0.5</td></tr><tr><td>Five or more baffles, rectangular</td><td>Not listed</td><td>0.7</td></tr><tr><td>Filters</td><td>0.7</td><td>0.7</td></tr><tr><td>Pipe</td><td>1.0</td><td>0.9 from 5:1 length to diameter, 1.0 from 40:1</td></tr></tbody></table></div>
+<h2>What the factor does to contact time</h2><div class="formula">Theoretical time = volume / peak flow<br>Effective time T10 = theoretical time × baffling factor<br>CT = residual (mg/L) × T10 (min)</div><div class="table-scroll" role="region" aria-label="Effective contact time by baffling factor" tabindex="0" style="--table-min-width: 560px;"><table><thead><tr><th>Theoretical time</th><th>0.1</th><th>0.3</th><th>0.5</th><th>0.7</th><th>1.0</th></tr></thead><tbody><tr><td>30 min</td><td>3 min</td><td>9 min</td><td>15 min</td><td>21 min</td><td>30 min</td></tr><tr><td>60 min</td><td>6 min</td><td>18 min</td><td>30 min</td><td>42 min</td><td>60 min</td></tr><tr><td>120 min</td><td>12 min</td><td>36 min</td><td>60 min</td><td>84 min</td><td>120 min</td></tr><tr><td>240 min</td><td>24 min</td><td>72 min</td><td>120 min</td><td>168 min</td><td>240 min</td></tr></tbody></table></div>
+<div class="worked-example"><h2>Worked example</h2><p>A 480 m³ basin at 240 m³/h has a theoretical time of 120 minutes. With a factor of 0.7, T10 is 84 minutes. At an outlet residual of 1.4 mg/L, CT is 117.6 mg·min/L. If the basin were unbaffled, with a factor of 0.1, the same water would get only 16.8 mg·min/L.</p></div>
+<h2>Common mistakes</h2><ul><li><strong>Counting a bladder tank.</strong> Water enters and leaves by the same pipe, so Pennsylvania gives it no contact time at all.</li><li><strong>Using the full tank volume.</strong> Use the lowest operating level. Texas allows only 30% or 50% of nominal volume for most clearwells.</li><li><strong>Using average flow.</strong> Use the peak flow through that vessel.</li><li><strong>Trusting a table over a test.</strong> A tracer study measures T10 directly and replaces the estimated factor.</li></ul><p>Enter your own factor, flow and residual in the <a href="/tools/disinfection-contact-time-calculator/">contact time calculator</a>.</p><div class="notice"><strong>Reference boundary.</strong> Do not convert an indicative value into a universal design, health or legal requirement. Check the cited source, laboratory context, certified claim and applicable jurisdiction.</div><h2>Sources</h2><ul class="source-list"><li><a href="https://epa.gov/system/files/documents/2022-02/disprof_bench_3rules_final_508.pdf" rel="noopener noreferrer">U.S. EPA — Disinfection Profiling and Benchmarking Technical Guidance (2020)</a></li><li><a href="https://www.tceq.texas.gov/downloads/drinking-water/plan-technical-review/guidance/rg-559.pdf" rel="noopener noreferrer">Texas TCEQ RG-559 — Baffling factors and T10 calculations</a></li><li><a href="https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-water-systems-permits/tracer-studies-and-contact-time.html" rel="noopener noreferrer">Pennsylvania DEP — Tracer studies and contact time</a></li></ul><section aria-labelledby="related-heading"><h2 id="related-heading">Continue the workflow</h2><div class="related-grid"><a href="/tools/disinfection-contact-time-calculator/">Disinfection Contact Time Calculator<br><span class="meta-line">Open next →</span></a><a href="/tools/chlorine-dose-solution-volume-calculator/">Chlorine Dose & Solution Volume Calculator<br><span class="meta-line">Open next →</span></a><a href="/guides/build-water-treatment-train/">How to Build a Water Treatment Train<br><span class="meta-line">Open next →</span></a><a href="/systems/water-treatment-quality/">Water Treatment & Water Quality workflow<br><span class="meta-line">Open next →</span></a></div></section></article><aside class="sidebar"><h2>Reference bench</h2><ul><li><a href="/systems/water-treatment-quality/">System workflow</a></li><li><a href="/tools/">Working tools</a></li><li><a href="/guides/">Field guides</a></li></ul></aside></div>
+    </div>
+  </main>
+  <div data-footer-slot></div>
+</body>
+</html>

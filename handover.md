@@ -17,7 +17,8 @@ Codex가 2026-07-29 ~ 2026-12-01에 남긴 원본 기록은 손대지 않고 `do
 1. **홈 하단 디렉토리 배지 영역은 수정·삭제·이동·리팩터링하지 않는다.** KittyLaunch, SellWithBoost, Twelve Tools, Findly, BoostDomainRating 5개. 사용자가 직접 등록·관리한다. `tools-qa/qa.mjs`가 마크업을 그대로 검사한다.
 2. **주간 리뷰용 GSC·GA4·Bing 보고서(6개)는 사용자가 직접 준다.** 따로 물어보지 말고, 받은 파일만 읽기 전용으로 쓴다. 원본은 커밋하지 않는다.
 3. **고칠 것이 있으면 묻지 말고 고친다.** 결과만 짧게 보고한다. (2026-12-23 사용자 지시)
-4. 작업이 끝날 때마다 이 파일을 갱신하고 `main`에 push한다.
+4. **공격적 확장 전략을 유지한다.** 롱테일 키워드를 활용하고, 수익화 관점으로 우선순위를 정하고, 신규 전에 기존 페이지와 중복을 확인한다. 할 것이 정말 없으면 안 해도 되지만 전략 자체를 바꾸지 않는다. 색인은 사용자가 준 자료로만 판단한다. 대시보드·시각화 자료는 만들지 않는다. (2026-12-23 사용자 지시)
+5. 작업이 끝날 때마다 이 파일을 갱신하고 `main`에 push한다.
 
 ## Codex가 쓰던 관행 (사용자 규칙으로 확인된 것은 아님)
 
@@ -25,16 +26,16 @@ Codex가 2026-07-29 ~ 2026-12-01에 남긴 원본 기록은 손대지 않고 `do
 
 ## 현재 상태 (2026-12-23 기준)
 
-- 공개 페이지 112개: 기본 7 (홈, Tools/Guides/Reference 목록, About, Contact, Privacy), 시스템 허브 10, 도구 59, 가이드 22, 레퍼런스 14
+- 공개 페이지 118개: 기본 7 (홈, Tools/Guides/Reference 목록, About, Contact, Privacy), 시스템 허브 10, 도구 61, 가이드 22, 레퍼런스 18
 - 워크플로 10개: Pumps·Pressure·Pipe / Wells·Storage·Rainwater / Irrigation·Sprinkler / Water Treatment·Quality / Greywater Reuse / Vehicle Wash Reclaim / Metal Finishing Rinse Water / Monitoring Well Sampling / Water Laboratory QA / Rainfall Records
-- 모든 페이지: 자기 자신을 가리키는 canonical, `index,follow`, 고유 title·description, JSON-LD, 빵부스러기. `robots.txt`는 전체 허용, `sitemap.xml` 112개 = 실제 페이지와 일치.
+- 모든 페이지: 자기 자신을 가리키는 canonical, `index,follow`, 고유 title·description, JSON-LD, 빵부스러기. `robots.txt`는 전체 허용, `sitemap.xml` 118개 = 실제 페이지와 일치.
 - 배포 제외 경계: `_config.yml`의 `exclude`로 `docs/`, `tools-qa/`, `handover.md`, `README.md`, `package*.json`은 사이트에 올라가지 않는다.
 
 ## 사이트 구조와 수정 방법
 
 **HTML을 직접 고치지 않는다.** 모든 공개 HTML·`sitemap.xml`·`robots.txt`는 생성기 출력이다.
 
-- 생성기: `tools-qa/generate-site.mjs` (+ `water-laboratory-content.mjs`, `rainfall-records-content.mjs`, `matrix-spike-batch-content.mjs`)
+- 생성기: `tools-qa/generate-site.mjs` (+ `water-laboratory-content.mjs`, `rainfall-records-content.mjs`, `matrix-spike-batch-content.mjs`, `long-tail-content.mjs`)
   - 페이지 목록은 파일 끝의 `pages` 배열. 도구는 `toolData`, 가이드는 `guideData`, 레퍼런스는 `referenceData`.
   - 페이지를 고치면 그 페이지의 `dateModified`(도구는 `modified`, 레퍼런스는 `modified`)와 화면 표시용 `reviewed`도 같이 올린다. sitemap `lastmod`가 여기서 나온다.
   - title이 65자를 넘으면 `documentTitle()`이 " | Water Systems Bench"를 자동으로 뗀다.
@@ -43,18 +44,19 @@ Codex가 2026-07-29 ~ 2026-12-01에 남긴 원본 기록은 손대지 않고 `do
 - 도구 페이지의 검토일은 생성기의 `toolReviewed`/`toolModified` 한 곳에서 정한다.
 - 단위가 시간당 값이면 라벨에 "per hour"를 쓴다. `rainfall` 단위 표시는 mm/in로만 나오기 때문이다.
 - `404.html`도 생성기가 만든다. noindex이고 sitemap에 넣지 않는다.
+- 페이지를 추가하면 개수를 같이 올린다: 생성기의 `pages.length`, `qa.mjs`, `publish-boundary-qa.mjs`, `navigation-qa.mjs`, `analytics-qa.mjs`, README, `llms.txt`(수동 파일).
 - 결과 표는 반드시 `<div class="table-scroll" role="region" tabindex="0" ...>`로 감싸고, 해당 도구의 `.result-panel`에 `minWidth = "0"`을 준다. 안 그러면 모바일에서 페이지 전체가 가로로 넓어진다.
 
 ## 작업 순서
 
 ```bash
 npm run generate            # 생성 후 git diff로 의도한 파일만 바뀌었는지 확인
-npm run verify:calculations # 계산 검증 (현재 1021개)
-npm run qa                  # 공개 경계·GA4·정적·내비게이션 (112페이지)
+npm run verify:calculations # 계산 검증 (현재 1053개)
+npm run qa                  # 공개 경계·GA4·정적·내비게이션 (118페이지)
 ```
 
 - 생성기를 손대지 않은 깨끗한 상태에서 `npm run generate`를 돌리면 diff가 0이어야 한다.
-- 브라우저 확인: 저장소의 `npm run qa:browser`(`rainfall-records-browser-qa.mjs`, 112페이지×5폭)는 외부 배지 이미지를 불러와야 통과한다. Claude 작업 환경에서는 외부 사이트 접속이 막혀 이 러너가 홈 배지에서 실패한다. 대신 Playwright(Python)+`/usr/bin/google-chrome`로 112페이지를 390/1280px에서 열고, 59개 도구의 계산 버튼을 기본값으로 눌러 가로 넘침·오류를 확인한다.
+- 브라우저 확인: 저장소의 `npm run qa:browser`(`rainfall-records-browser-qa.mjs`, 112페이지×5폭)는 외부 배지 이미지를 불러와야 통과한다. Claude 작업 환경에서는 외부 사이트 접속이 막혀 이 러너가 홈 배지에서 실패한다. 대신 Playwright(Python)+`/usr/bin/google-chrome`로 118페이지를 390/1280px에서 열고, 61개 도구의 계산 버튼을 기본값으로 눌러 가로 넘침·오류를 확인한다.
 - Claude 환경에서는 셸로 watersystemsbench.com에 접속할 수 없다. 라이브 확인은 클라우드 브라우저나 WebFetch, 배포 확인은 GitHub Actions 페이지(`pages-build-deployment`)로 한다.
 - 커밋 → `git push origin main` → Actions 배포 성공 확인 → 라이브에서 바뀐 페이지 확인.
 
@@ -65,6 +67,12 @@ npm run qa                  # 공개 경계·GA4·정적·내비게이션 (112�
 3. **Cloudflare 설정 화면은 계정 로그인이 필요해 보지 못했다.** 밖에서 본 동작은 정상이다(2026-12-23): `http://www` 주소가 경로와 쿼리를 유지한 채 `https://watersystemsbench.com`으로 이동, `robots.txt`가 저장소 내용 그대로, 배포가 2분 안에 반영.
 4. 비슷한 주제의 페이지(절감 계산기 3개, RO 계산기 3개, 저압 도구-가이드 2쌍)는 **합치지 않고 역할을 나눴다.** 입력 단위와 업종이 달라서다. 주간 보고서에서 같은 검색어에 두 페이지가 번갈아 나오면 그때 통합을 다시 검토한다.
 5. `docs/`의 나머지 문서는 Codex 시절 기록이다. 현재 상태의 기준은 이 파일이다.
+
+## 다음 주간 리뷰에서 볼 것
+
+- 2026-12-23 신규 6개가 색인·노출되는지. 특히 압력탱크 묶음(크기 계산기 / 프리차지 계산기 / 드로다운 차트 / 가이드)이 같은 검색어에서 번갈아 나오는지. 역할은 새 탱크 고르기 / 설치된 탱크 점검 / 표 조회 / 개념과 증상.
+- GSC 색인 수가 12-04 107개에서 12-15 이후 97개로 줄었다. 원인 URL은 받은 자료에 없다. 같은 날 도구 설명 중복을 없앴으니 다음 자료에서 회복 여부를 본다. "크롤링됨 - 미색인" 15개의 URL 목록이 오면 그 페이지부터 본다.
+- 다음 후보: 정속·인버터(VFD) 펌프용 압력탱크, 세대수별 저장탱크 크기, 염소 투입(GSC 285노출이나 평균 42위로 경쟁이 강함).
 
 ## 작업 기록
 
@@ -99,3 +107,14 @@ npm run qa                  # 공개 경계·GA4·정적·내비게이션 (112�
 - USACE 매뉴얼 링크를 EPA EPANET 2.2 매뉴얼로, USGS 링크를 같은 문서의 usgs.gov 페이지로, RSC 논문을 DOI로 교체.
 - **Hazen–Williams C값 표 수정**: 기존 표가 EPA 표와 달랐다(플라스틱 145–150 → 140–150, 강관 130–145 → 140–150, 시멘트 라이닝 140–150 → 콘크리트 라이닝 120–140). 출처가 없던 "오래된 관 80–130"은 빼고 현장 측정을 안내.
 - 503과 도메인 동작 점검 결과는 위 "지켜볼 것"에 정리.
+
+### 2026-12-23 (4차) — 주간 리뷰, 롱테일 확장 6페이지
+
+- 자료: GSC 실적·색인, GA4(11-25~12-22), Bing 검색어 890개·페이지 70개.
+- **근거와 결정** (Bing 검색어에 같은 의도가 반복된 것만 선택, 기존 112페이지와 중복 확인)
+  - `/tools/pressure-tank-precharge-drawdown-calculator/`: "25/45 pre charge", "tank draw down calculator" 등. 일반 크기 계산기는 경쟁 사이트가 많아, 잘못 충전된 탱크(과충전 포함)를 점검하는 쪽으로 차별화.
+  - `/tools/borehole-pump-hp-to-flow-calculator/`: "7.5 hp borehole pump discharge", "11.5 kw ... 210 metres" 등. 기존 플래너(유량→펌프)의 반대 방향. 효율 범위와 관정 산출량 한계를 함께 판정.
+  - `/reference/pressure-tank-drawdown-chart/`, `/reference/well-casing-volume-chart/`, `/reference/water-test-report-abbreviations/`, `/reference/baffling-factors-contact-time/`.
+- **보강**: 펌프 곡선 가이드(Bing 103노출 0클릭)에 "duty point 뜻 / 찾는 법 / 위치별 의미" 추가. 관련 기존 페이지 9곳에서 신규로 내부 링크. 허브 3개 갱신.
+- 신규 내용은 `tools-qa/long-tail-content.mjs`, 검증은 `verify-long-tail.mjs`(32개). 표 숫자는 계산 함수에서 생성. Amtrol 공개 수치와 6% 이내로 일치.
+- 확인: `qa` 118페이지, 계산 검증 9개 스크립트, 390/1280px 236회 렌더와 도구 61개 계산에서 문제 0.

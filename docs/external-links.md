@@ -77,3 +77,20 @@ PDF는 탭이 오류 제목 없이 열린 것까지만 확인했고 본문은 �
 - <https://www.westlakepipe.com/sites/default/files/PL-PS-025-CA-EN-0522.1_Sch40-Sch80-Pressure-Pipe.pdf>
 - <https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/water-safety-and-quality/drinking-water-quality-guidelines>
 - <https://www.yourhome.gov.au/water/rainwater> — 자동 접속을 막음. 검색 결과로 해당 문서가 게시돼 있는 것을 확인
+
+## 2026-12-23 확장에서 추가 (WebFetch 또는 검색 결과로 내용 확인)
+
+- <https://www.amtrol.com/welltanksupport/>
+- <https://www.thedriller.com/articles/88403-tech-topics-how-to-calculate-and-control-pressure-tank-drawdown>
+- <https://extension.okstate.edu/fact-sheets/irrigation-pump-system-testing.html>
+- <https://cdn.shopify.com/s/files/1/1402/0867/files/Amtrol_Sizing_Guide.pdf>
+- <https://cdn.shopify.com/s/files/1/1402/0867/files/Amtrol_Brochure.pdf>
+- <https://www.pentair.com/content/dam/extranet/web/nam/wellmate/datasheets/wm01-inlinepressuretank-mr14-ds.pdf>
+- <https://epa.gov/sites/default/files/2017-07/documents/groundwater_sampling301_af.r4.pdf>
+- <https://dec.alaska.gov/spar/csp/faq/lab-data>
+- <https://www.maine.gov/dhhs/mecdc/services/maine-public-health-laboratory/environmental-chemistry/acronym-list>
+- <https://healthweb-back.health.ny.gov/environmental/water/drinking/privatewellspilot/docs/understanding_your_lab_report.pdf>
+- <https://www.waterboards.ca.gov/ciwqs/docs/chc_npdes/nd_dnq_guidance.pdf>
+- <https://epa.gov/system/files/documents/2022-02/disprof_bench_3rules_final_508.pdf>
+- <https://www.tceq.texas.gov/downloads/drinking-water/plan-technical-review/guidance/rg-559.pdf>
+- <https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-water-systems-permits/tracer-studies-and-contact-time.html>

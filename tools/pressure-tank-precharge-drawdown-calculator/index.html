@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pressure Tank Precharge &amp; Drawdown Calculator</title>
+  <meta name="description" content="Find the precharge for any cut-in and cut-out pressure, then see how much usable water an existing pressure tank gives at its measured air charge.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://watersystemsbench.com/tools/pressure-tank-precharge-drawdown-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Water Systems Bench">
+  <meta property="og:title" content="Pressure Tank Precharge &amp; Drawdown Calculator">
+  <meta property="og:description" content="Find the precharge for any cut-in and cut-out pressure, then see how much usable water an existing pressure tank gives at its measured air charge.">
+  <meta property="og:url" content="https://watersystemsbench.com/tools/pressure-tank-precharge-drawdown-calculator/">
+  <meta property="og:image" content="https://watersystemsbench.com/assets/og.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/content.css">
+  <link rel="stylesheet" href="/assets/css/calculator.css">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7FB08YPX7C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7FB08YPX7C');
+</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://watersystemsbench.com/tools/pressure-tank-precharge-drawdown-calculator/#application","name":"Pressure Tank Precharge & Drawdown Calculator","description":"Find the precharge for any cut-in and cut-out pressure, then see how much usable water an existing pressure tank gives at its measured air charge.","url":"https://watersystemsbench.com/tools/pressure-tank-precharge-drawdown-calculator/","applicationCategory":"EngineeringApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript"},{"@type":"BreadcrumbList","@id":"https://watersystemsbench.com/tools/pressure-tank-precharge-drawdown-calculator/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://watersystemsbench.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://watersystemsbench.com/tools/"},{"@type":"ListItem","position":3,"name":"Pressure Tank Precharge & Drawdown Calculator","item":"https://watersystemsbench.com/tools/pressure-tank-precharge-drawdown-calculator/"}]}]}</script>
+  <script type="module" src="/assets/js/partials.js"></script>
+  <script type="module" src="/assets/js/main.js"></script>
+  <script type="module" src="/assets/js/tools/pressure-tank-precharge.js"></script>
+</head>
+<body>
+  <div data-header-slot></div>
+  <main id="main-content">
+    <div class="page-shell">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Tools</a></li><li><span aria-current="page">Pressure Tank Precharge & Drawdown Calculator</span></li></ol></nav>
+      <header class="hero compact"><div><p class="eyebrow">Wells, storage & rainwater / Calculator</p><h1>Pressure Tank Precharge & Drawdown Calculator</h1><p class="lede">Find the precharge for any cut-in and cut-out pressure, then see how much usable water an existing pressure tank gives at its measured air charge.</p></div><p class="hero-note">Preliminary planning output only. Use measured data where possible and verify manufacturer and jurisdiction-specific requirements.</p></header>
+  <p class="meta-line">Last reviewed: December 23, 2026 · SI first · US customary supported</p>
+  <div class="tool-layout"><section class="instrument-panel"><div class="panel-heading"><h2>Bench inputs</h2><span class="panel-code">INPUT / SET</span></div><form data-tool-form="tank-precharge"><div class="field full"><label for="unitSystem">Unit system</label><select id="unitSystem" name="unitSystem" data-unit-system><option value="SI">SI — metric</option><option value="US">US customary</option></select></div><div class="field-grid"><div class="field "><label for="tankVolume">Tank total volume (<span data-unit-label="volume"></span>)</label><input id="tankVolume" name="tankVolume" data-label="Tank total volume" type="number" value="166" data-unit-kind="volume" step="any" required><span class="hint">The nominal volume on the label, not the drawdown.</span></div><div class="field "><label for="precharge">Measured air precharge (<span data-unit-label="pressure"></span>)</label><input id="precharge" name="precharge" data-label="Measured air precharge" type="number" value="172" data-unit-kind="pressure" step="any" required><span class="hint">Read with the pump off and the water side drained to zero.</span></div><div class="field "><label for="cutIn">Pump cut-in pressure (<span data-unit-label="pressure"></span>)</label><input id="cutIn" name="cutIn" data-label="Pump cut-in pressure" type="number" value="276" data-unit-kind="pressure" step="any" required><span class="hint">1 bar = 100 kPa.</span></div><div class="field "><label for="cutOut">Pump cut-out pressure (<span data-unit-label="pressure"></span>)</label><input id="cutOut" name="cutOut" data-label="Pump cut-out pressure" type="number" value="414" data-unit-kind="pressure" step="any" required></div><div class="field "><label for="pumpFlow">Optional pump flow (<span data-unit-label="flow"></span>)</label><input id="pumpFlow" name="pumpFlow" data-label="Optional pump flow" type="number" value="" data-unit-kind="flow" step="any" ><span class="hint">Adds the refill run time.</span></div></div><p class="form-error" data-form-error role="alert"></p><div class="button-row"><button class="button" type="submit">Check precharge</button><button class="button secondary" type="reset">Reset</button></div></form></section><section class="result-panel" aria-label="Result">
+    <div class="panel-heading"><h2>Operating report</h2><span class="panel-code">RESULT / LIVE</span></div>
+    <div class="result-empty"><p>Enter the known values, then calculate to build a result summary.</p></div>
+    <div class="result-report" aria-live="polite" hidden>
+      <div class="primary-reading"><span class="reading-label"></span><span class="reading-value"></span></div>
+      <div class="result-block"><h3>Supporting calculations</h3><ul data-supporting></ul></div>
+      <div class="result-block"><h3>Interpretation</h3><p data-interpretation></p></div>
+      <p class="result-warning" data-warning></p>
+      <div class="result-actions"><button class="button small secondary" type="button" data-result-action data-copy-result disabled>Copy result</button><button class="button small secondary" type="button" data-result-action data-print-result disabled>Print result</button></div>
+    </div>
+  </section></div>
+  <div class="content-layout"><article class="article-body">
+    <h2>What this tool does</h2><p>Checks a tank that is already installed. It gives the usual precharge for your switch setting in psi, bar and kPa, and compares the drawdown you have with the drawdown you should have.</p>
+    <h2>When to use it</h2><p>Use it after changing a pressure switch, when a pump starts too often, or when tap pressure drops suddenly before the pump starts. To choose the size of a new tank, use the <a href="/tools/pressure-tank-sizing-calculator/">Pressure Tank Sizing Calculator</a> instead.</p>
+    <h2>Inputs and supported units</h2><p><strong>Values to enter</strong></p><ul><li>Tank total volume (L or US gal)</li><li>Measured air precharge (kPa or psi)</li><li>Pump cut-in pressure (kPa or psi)</li><li>Pump cut-out pressure (kPa or psi)</li></ul><p><strong>Optional, or needed only in some cases</strong></p><ul><li>Pump flow (L/min or US GPM)</li></ul><p>Switching between SI and US units converts the numbers already entered.</p>
+    <h2>Calculation or decision method</h2><div class="formula">Usual precharge = cut-in − 2 psi (13.8 kPa)</div><div class="formula">Water in tank at pressure P = tank volume × (1 − P<sub>precharge</sub> / P), absolute pressures, never below zero</div><div class="formula">Drawdown = water at cut-out − water at cut-in</div><p>Most tank calculators assume the precharge is already correct. This one accepts any measured value, including an overcharged tank where the air cell fills the whole shell before cut-in.</p><h2>Precharge for common switch settings</h2><div class="table-scroll" role="region" aria-label="Precharge by pressure switch setting" tabindex="0" style="--table-min-width: 460px;"><table><thead><tr><th>Cut-in / cut-out</th><th>Usual precharge</th><th>In bar</th></tr></thead><tbody><tr><td>20 / 40 psi</td><td>18 psi</td><td>1.24 bar</td></tr><tr><td>25 / 45 psi</td><td>23 psi</td><td>1.59 bar</td></tr><tr><td>30 / 50 psi</td><td>28 psi</td><td>1.93 bar</td></tr><tr><td>40 / 60 psi</td><td>38 psi</td><td>2.62 bar</td></tr><tr><td>50 / 70 psi</td><td>48 psi</td><td>3.31 bar</td></tr><tr><td>60 / 80 psi</td><td>58 psi</td><td>4.00 bar</td></tr></tbody></table></div><h2>How to measure precharge</h2><ol><li>Switch off power to the pump.</li><li>Open a tap and drain the system until the gauge reads zero. A reading taken with water pressure on the tank shows system pressure, not precharge.</li><li>Read the air valve with an accurate tire gauge.</li><li>Add or release air to the value on the tank label, close the tap and restore power.</li></ol>
+    <h2>How to interpret the result</h2><p>Compare the two drawdown figures first. If the measured value is well below the usual one, correcting the air charge may cure frequent pump starts without a new tank. If they are close, the air charge is not the problem: the tank may be too small, or there may be a leak or a faulty check valve.</p><p>A precharge above cut-in needs a different reading. The tank can still show a normal volume, but it empties before the switch closes. The sign is a sudden loss of pressure at the tap just before the pump starts. The tool marks a precharge within 2 psi of the usual value as near; the tank label decides the final setting.</p>
+    <div class="worked-example"><h2>Worked example</h2><p>A 44 US gal tank runs on a 40/60 psi switch, but its air charge has dropped to 25 psi. The usual setting is 38 psi. Usable drawdown is about 8.6 US gal instead of 11.4 US gal, or 75% of what the tank should give.</p></div>
+    <h2>Assumptions</h2><p>Constant temperature, sea-level atmospheric pressure and a captive-air tank whose full shell volume can hold air. Switch pressures are measured at the tank.</p>
+    <h2>Limitations</h2><p>The bladder's own volume, acceptance limits, altitude and temperature are not modelled, so a manufacturer's drawdown table can differ by several percent. Variable-speed and constant-pressure systems use other precharge rules, often a percentage of the set pressure.</p>
+    <div class="notice"><strong>Safety and review boundary.</strong> A pressure tank stores energy. Never exceed the pressure on its label, and do not open or repair a pressurized tank.</div>
+    <h2>Sources</h2><ul class="source-list"><li><a href="https://www.amtrol.com/welltanksupport/" rel="noopener noreferrer">Amtrol — Well tank support: precharge settings and checks</a></li><li><a href="https://www.pentair.com/content/dam/extranet/web/nam/pro-source/manuals/steel-pressure-tanks-manual.pdf" rel="noopener noreferrer">Pentair — Steel Pressure Tanks Owner’s Manual</a></li><li><a href="https://www.thedriller.com/articles/88403-tech-topics-how-to-calculate-and-control-pressure-tank-drawdown" rel="noopener noreferrer">The Driller — How to calculate and control pressure-tank drawdown</a></li></ul>
+    <section aria-labelledby="related-heading"><h2 id="related-heading">Continue the workflow</h2><div class="related-grid"><a href="/tools/pressure-tank-sizing-calculator/">Pressure Tank Sizing Calculator<br><span class="meta-line">Open next →</span></a><a href="/reference/pressure-tank-drawdown-chart/">Pressure Tank Drawdown Chart<br><span class="meta-line">Open next →</span></a><a href="/tools/pump-short-cycling-analyzer/">Pump Short-Cycling Analyzer<br><span class="meta-line">Open next →</span></a><a href="/guides/pressure-tank-drawdown-short-cycling/">Pressure Tank Drawdown & Short Cycling<br><span class="meta-line">Open next →</span></a><a href="/systems/wells-storage-rainwater/">Parent wells and rainwater workflow<br><span class="meta-line">Open next →</span></a></div></section>
+  </article><aside class="sidebar"><h2>Bench sequence</h2><ul><li><a href="/systems/wells-storage-rainwater/">Wells, Storage & Rainwater workflow</a></li><li><a href="/guides/complete-well-water-system-planning/">Plan the connected source system</a></li><li><a href="/reference/water-demand-planning-factors/">Check demand factors</a></li><li><a href="/contact/">Report a content issue</a></li></ul></aside></div>
+    </div>
+  </main>
+  <div data-footer-slot></div>
+</body>
+</html>
