@@ -11,6 +11,7 @@ export function computeOperatingCost({ powerKW, hoursPerDay, daysPerYear, tariff
 
 const form = typeof document === "undefined" ? null : document.querySelector("[data-tool-form='cost']");
 if (form) {
+  form.closest(".tool-layout").querySelector(".result-panel").style.minWidth = "0";
   setupForm(form, (current) => {
     const currency = current.elements.currency.value.trim().replace(/[<>]/g, "") || "currency units";
     const rows = [];
@@ -24,7 +25,7 @@ if (form) {
     }
     rows.sort((a, b) => a.annualTotal - b.annualTotal);
     const base = rows[0];
-    const table = `<table class="comparison-table"><thead><tr><th>Scenario</th><th>Daily kWh</th><th>Annual kWh</th><th>Electricity</th><th>Annual total</th><th>5-year total</th></tr></thead><tbody>${rows.map((row) => `<tr><td>${row.name}</td><td>${formatNumber(row.dailyEnergy, 1)}</td><td>${formatNumber(row.annualEnergy, 0)}</td><td>${formatNumber(row.electricityCost, 2)}</td><td>${formatNumber(row.annualTotal, 2)}</td><td>${formatNumber(row.fiveYear, 2)}</td></tr>`).join("")}</tbody></table>`;
+    const table = `<div class="table-scroll" role="region" tabindex="0" aria-label="Operating cost comparison; scroll for all columns" style="--table-min-width: 520px"><table class="comparison-table"><thead><tr><th>Scenario</th><th>Daily kWh</th><th>Annual kWh</th><th>Electricity</th><th>Annual total</th><th>5-year total</th></tr></thead><tbody>${rows.map((row) => `<tr><td>${row.name}</td><td>${formatNumber(row.dailyEnergy, 1)}</td><td>${formatNumber(row.annualEnergy, 0)}</td><td>${formatNumber(row.electricityCost, 2)}</td><td>${formatNumber(row.annualTotal, 2)}</td><td>${formatNumber(row.fiveYear, 2)}</td></tr>`).join("")}</tbody></table></div>`;
     renderResult(current, {
       label: "Lowest annual operating cost",
       primary: `${base.name}`,

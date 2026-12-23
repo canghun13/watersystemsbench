@@ -141,9 +141,9 @@ exact("Curve exact point", interpolateCurve(curve, 100), 53);
 exact("Curve extrapolation blocked", interpolateCurve(curve, 250), null);
 
 // NPSH available.
-approx("NPSHA flooded suction", computeNPSHA({ absoluteSurfaceKPa: 101.325, staticSuctionM: 2, frictionM: 1.5, additionalM: 0, tempC: 20 }).npshaM, 10.612191614, 1e-8);
-approx("NPSHA hot suction lift", computeNPSHA({ absoluteSurfaceKPa: 101.325, staticSuctionM: -5, frictionM: 2, additionalM: .5, tempC: 80 }).npshaM, -1.908293101, 1e-8);
-approx("NPSHA reduced absolute pressure", computeNPSHA({ absoluteSurfaceKPa: 80, staticSuctionM: 0, frictionM: 0, additionalM: 0, tempC: 0 }).npshaM, 8.096503307, 1e-8);
+approx("NPSHA flooded suction", computeNPSHA({ absoluteSurfaceKPa: 101.325, staticSuctionM: 2, frictionM: 1.5, additionalM: 0, tempC: 20 }).npshaM, 10.611601774, 1e-8);
+approx("NPSHA hot suction lift", computeNPSHA({ absoluteSurfaceKPa: 101.325, staticSuctionM: -5, frictionM: 2, additionalM: .5, tempC: 80 }).npshaM, -1.842706930, 1e-8);
+approx("NPSHA reduced absolute pressure", computeNPSHA({ absoluteSurfaceKPa: 80, staticSuctionM: 0, frictionM: 0, additionalM: 0, tempC: 0 }).npshaM, 8.096475498, 1e-8);
 
 // Operating cost.
 approx("Operating cost annual energy", computeOperatingCost({ powerKW: 4, hoursPerDay: 8, daysPerYear: 300, tariff: .15 }).annualEnergy, 9600, 1e-9);

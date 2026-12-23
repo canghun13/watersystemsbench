@@ -27,6 +27,7 @@ export function interpolateCurve(points, dutyFlow) {
 
 const form = typeof document === "undefined" ? null : document.querySelector("[data-tool-form='curve']");
 if (form) {
+  form.closest(".tool-layout").querySelector(".result-panel").style.minWidth = "0";
   setupUnitSystem(form);
   setupForm(form, (current) => {
     const dutyFlow = numberValue(current, "dutyFlow", { allowZero: false, max: 1000000 });
@@ -45,7 +46,7 @@ if (form) {
         rows.push({ name, head, margin, status });
       }
     }
-    const table = `<table class="comparison-table"><thead><tr><th>Candidate</th><th>Head at duty flow</th><th>Margin</th><th>Screening result</th></tr></thead><tbody>${rows.map((row) => `<tr><td>${row.name.replace(/[<>]/g, "")}</td><td>${row.head == null ? "—" : formatNumber(row.head, 2)}</td><td>${row.margin == null ? "—" : `${formatNumber(row.margin, 1)}%`}</td><td>${row.status}</td></tr>`).join("")}</tbody></table>`;
+    const table = `<div class="table-scroll" role="region" tabindex="0" aria-label="Pump curve comparison; scroll for all columns" style="--table-min-width: 420px"><table class="comparison-table"><thead><tr><th>Candidate</th><th>Head at duty flow</th><th>Margin</th><th>Screening result</th></tr></thead><tbody>${rows.map((row) => `<tr><td>${row.name.replace(/[<>]/g, "")}</td><td>${row.head == null ? "—" : formatNumber(row.head, 2)}</td><td>${row.margin == null ? "—" : `${formatNumber(row.margin, 1)}%`}</td><td>${row.status}</td></tr>`).join("")}</tbody></table></div>`;
     const valid = rows.filter((row) => row.margin != null).sort((a, b) => Math.abs(a.margin - 10) - Math.abs(b.margin - 10));
     renderResult(current, {
       label: "Curve comparison",
