@@ -285,7 +285,7 @@ function mountRain(form) {
     reportNode.append(block);
     const printInputs = document.createElement("section");
     printInputs.className = "rain-print-inputs";
-    printInputs.innerHTML = `<h3>Entered input values — bounded CSV previews</h3><p>Headers and at most100 entered data rows per field are printed below. This is not a complete large-file record; keep the original source and full copied/exported packet.</p>${[...form.querySelectorAll("textarea")].map(field => `<h4>${esc(field.labels?.[0]?.textContent || field.id)}</h4><pre>${esc(field.value.replace(/\r\n?/g, "\n").split("\n").slice(0, 101).join("\n"))}</pre>`).join("")}`;
+    printInputs.innerHTML = `<h3>Entered input values — bounded CSV previews</h3><p>Headers and at most 100 entered data rows per field are printed below. This is not a complete large-file record; keep the original source and full copied/exported packet.</p>${[...form.querySelectorAll("textarea")].map(field => `<h4>${esc(field.labels?.[0]?.textContent || field.id)}</h4><pre>${esc(field.value.replace(/\r\n?/g, "\n").split("\n").slice(0, 101).join("\n"))}</pre>`).join("")}`;
     block.append(printInputs);
     fileStatus.textContent = `Review ready below: ${result.sourceRows} source rows. Keep the input basis and unknown-data flags with the result.`;
     const entered = [...form.querySelectorAll("textarea")].map(field => `${field.id}:\n${field.value}`).join("\n\n");
