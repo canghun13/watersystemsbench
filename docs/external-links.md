@@ -6,7 +6,7 @@ PDF는 탭이 오류 제목 없이 열린 것까지만 확인했고 본문은 �
 
 - <https://19january2021snapshot.epa.gov/sites/static/files/2018-06/documents/r1-dr-inorganic-worksheets-2018.pdf>
 - <https://archive.epa.gov/enviro/html/icr/web/html/toxrpd.html>
-- <https://content.ces.ncsu.edu/water-needs-assessment-tool-a-guide-for-technical-specialists> — **직접 확인 필요**: 연결 시간 초과
+- <https://content.ces.ncsu.edu/water-needs-assessment-tool-a-guide-for-technical-specialists> — 브라우저는 시간 초과. WebFetch 저장본으로 본문이 인용 내용과 맞는 것을 확인
 - <https://datatool.pumps.org/pump-fundamentals/combined>
 - <https://datatool.pumps.org/pump-fundamentals/pump-principles>
 - <https://directives.nrcs.usda.gov/sites/default/files2/1712932413/25695.pdf>
@@ -25,9 +25,9 @@ PDF는 탭이 오류 제목 없이 열린 것까지만 확인했고 본문은 �
 - <https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1018SSR.TXT>
 - <https://opencdss.state.co.us/tstool/14.8.6/doc-user/command-ref/Delta/Delta/>
 - <https://opencdss.state.co.us/tstool/latest/doc-user/command-ref/Cumulate/Cumulate/>
-- <https://pubs.rsc.org/en/content/articlehtml/2023/va/d2va00294a> — **직접 확인 필요**: 봇 확인 화면
+- <https://doi.org/10.1039/d2va00294a> — 출판사가 자동 접속을 막음. 논문과 DOI는 검색 결과로 확인
 - <https://pubs.usgs.gov/tm/04/c04/pdf/tm4c4.pdf>
-- <https://pubs.usgs.gov/twri/twri8a3/> — **직접 확인 필요**: 봇 차단
+- <https://www.usgs.gov/publications/use-submersible-pressure-transducers-water-resources-investigations> — 본문 확인(같은 문서의 공식 안내 페이지)
 - <https://pubs.usgs.gov/wsp/2220/report.pdf>
 - <https://search.r-project.org/CRAN/refmans/IETD/html/drawre.html>
 - <https://training.weather.gov/nwstc/Hydrology/HYDRO/BHModule/BH-unit3.HTML>
@@ -66,14 +66,14 @@ PDF는 탭이 오류 제목 없이 열린 것까지만 확인했고 본문은 �
 - <https://www.pca.state.mn.us/sites/default/files/wq-wwtp8-02.pdf>
 - <https://www.pentair.com/content/dam/extranet/web/nam/pro-source/data-sheets/S5530WS.pdf>
 - <https://www.pentair.com/content/dam/extranet/web/nam/pro-source/manuals/steel-pressure-tanks-manual.pdf>
-- <https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-4008.pdf> — **직접 확인 필요**: 봇 차단(Access Denied)
+- <https://usepa.github.io/EPANET2.2/3_network_model.html> — 본문 확인(USACE EM 1110-1-4008 대체)
 - <https://www.pumps.org/resources/pump-faqs/>
 - <https://www.rainbird.com/sites/default/files/media/documents/2018-02/IrrigationDesignManual.pdf>
 - <https://www.usgs.gov/centers/new-england-water-science-center/science/purge-analyzer-tool-pat-assess-optimal-pumping>
 - <https://www.usgs.gov/water-science-school/science/groundwater-wells>
 - <https://www.usgs.gov/water-science-school/science/water-science-glossary>
-- <https://www.waterquality.gov.au/guidelines/recycled-water> — **직접 확인 필요**: 오류 화면. 검색 결과에는 정상 노출
+- <https://www.waterquality.gov.au/guidelines/recycled-water> — 자동 접속을 막음. 검색 결과로 해당 문서가 게시돼 있는 것을 확인
 - <https://www.weather.gov/abrfc/map>
 - <https://www.westlakepipe.com/sites/default/files/PL-PS-025-CA-EN-0522.1_Sch40-Sch80-Pressure-Pipe.pdf>
 - <https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/water-safety-and-quality/drinking-water-quality-guidelines>
-- <https://www.yourhome.gov.au/water/rainwater> — **직접 확인 필요**: 봇 차단(403)
+- <https://www.yourhome.gov.au/water/rainwater> — 자동 접속을 막음. 검색 결과로 해당 문서가 게시돼 있는 것을 확인

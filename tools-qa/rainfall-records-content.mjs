@@ -18,7 +18,7 @@ export function createRainPages({ hero, cardGrid, sourceList, related, toolLayou
     delta: ["Colorado CDSS TSTool — Delta, missing endpoints and counter resets", "https://opencdss.state.co.us/tstool/14.8.6/doc-user/command-ref/Delta/Delta/"],
     cumulative: ["Colorado CDSS TSTool — Cumulate and double-mass analysis", "https://opencdss.state.co.us/tstool/latest/doc-user/command-ref/Cumulate/Cumulate/"],
     event: ["IETD method documentation — interval rainfall and chosen dry gaps", "https://search.r-project.org/CRAN/refmans/IETD/html/drawre.html"],
-    paper: ["Environmental Science: Advances — Extensive rainfall data analysis (2023)", "https://pubs.rsc.org/en/content/articlehtml/2023/va/d2va00294a"],
+    paper: ["Environmental Science: Advances — Extensive rainfall data analysis (2023)", "https://doi.org/10.1039/d2va00294a"],
     spatial: ["NOAA NWS — Basic Hydrologic Concepts: mean areal precipitation", "https://training.weather.gov/nwstc/Hydrology/HYDRO/BHModule/BH-unit3.HTML"],
     measures: ["NOAA NWS — Precipitation measurements and spatial methods", "https://www.weather.gov/abrfc/map"]
   };
