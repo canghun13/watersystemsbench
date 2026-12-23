@@ -39,6 +39,10 @@ Codex가 2026-07-29 ~ 2026-12-01에 남긴 원본 기록은 손대지 않고 `do
   - 페이지를 고치면 그 페이지의 `dateModified`(도구는 `modified`, 레퍼런스는 `modified`)와 화면 표시용 `reviewed`도 같이 올린다. sitemap `lastmod`가 여기서 나온다.
   - title이 65자를 넘으면 `documentTitle()`이 " | Water Systems Bench"를 자동으로 뗀다.
 - 계산 엔진: `assets/js/tools/*.js` (각 파일이 `compute...` 함수를 export, 화면 코드는 같은 파일 아래쪽). 공통: `assets/js/form-utils.js`, `assets/js/unit-conversions.js`.
+- 도구 페이지 본문: "Inputs" 목록은 생성기의 `toolInputs()`가 폼에서 자동으로 만든다. "How to interpret the result"는 `tools-qa/tool-page-notes.mjs`에 도구별로 쓴다(없으면 생성이 실패한다). 수질 실험실·강우 도구는 각자의 content 파일에 있다. 엔진의 기준값이나 판정 문구를 바꾸면 이 설명도 같이 고친다.
+- 도구 페이지의 검토일은 생성기의 `toolReviewed`/`toolModified` 한 곳에서 정한다.
+- 단위가 시간당 값이면 라벨에 "per hour"를 쓴다. `rainfall` 단위 표시는 mm/in로만 나오기 때문이다.
+- `404.html`도 생성기가 만든다. noindex이고 sitemap에 넣지 않는다.
 - 결과 표는 반드시 `<div class="table-scroll" role="region" tabindex="0" ...>`로 감싸고, 해당 도구의 `.result-panel`에 `minWidth = "0"`을 준다. 안 그러면 모바일에서 페이지 전체가 가로로 넓어진다.
 
 ## 작업 순서
@@ -54,17 +58,13 @@ npm run qa                  # 공개 경계·GA4·정적·내비게이션 (112�
 - Claude 환경에서는 셸로 watersystemsbench.com에 접속할 수 없다. 라이브 확인은 클라우드 브라우저나 WebFetch, 배포 확인은 GitHub Actions 페이지(`pages-build-deployment`)로 한다.
 - 커밋 → `git push origin main` → Actions 배포 성공 확인 → 라이브에서 바뀐 페이지 확인.
 
-## 남은 문제와 다음 할 일
+## 지켜볼 것
 
-1. **내용이 겹치는 페이지 검토** (검색 데이터를 보고 통합 또는 차별화)
-   - 절감·회수기간 계산기 3개: greywater-reuse-savings / vehicle-wash-reclaim-savings / rinse-water-savings-payback
-   - RO 계산기 3개: ro-recovery-reject-water / ro-production-demand / spot-free-rinse-ro-production
-   - 도구-가이드 짝: sprinkler-low-pressure-troubleshooter ↔ troubleshoot-low-pressure-sprinkler-zone, low-water-pressure-troubleshooter ↔ how-to-diagnose-low-water-pressure
-   - 수처리 도구 6개는 고유 문장 비율이 50% 안팎으로 가장 낮다 (공통 경고문이 많음).
-2. **공개 제외 URL이 가끔 503을 반환** (`/docs/...`, `/handover.html`, `/package.json`). 2026-11-24에 Codex가 관찰, 원인 미확인. 내부 문서가 노출된 적은 없다.
-3. **Cloudflare 설정(캐시, www 리다이렉트 등)은 저장소에 없다.** 설정 내용을 아직 모른다.
-4. 외부 링크 78개는 Claude 환경에서 접속할 수 없어 아직 점검하지 못했다.
-5. 오래된 계획 문서(`docs/page-inventory.md`, `docs/qa-and-operations.md` 등)는 Codex 시절 기록이다. 현재 상태의 기준은 이 파일이다.
+1. **자동 접속을 막는 출처 6곳과 새로 넣은 DOE PDF 1개**는 직접 열어 보지 못했다. `docs/external-links.md`에 표시해 두었다. 나머지 외부 링크는 2026-12-23에 정상 확인.
+2. **공개 제외 URL의 503**: 2026-11-24에 Codex가 관찰. 2026-12-23에 `/handover.html`, `/docs/page-inventory.html`, `/package.json`을 열었을 때는 모두 정상 404. 원인은 끝내 확인되지 않았다.
+3. **Cloudflare 설정(캐시, www 리다이렉트 등)은 저장소에 없다.** 사용자 계정에서만 볼 수 있다.
+4. 비슷한 주제의 페이지(절감 계산기 3개, RO 계산기 3개, 저압 도구-가이드 2쌍)는 **합치지 않고 역할을 나눴다.** 입력 단위와 업종이 달라서다. 주간 보고서에서 같은 검색어에 두 페이지가 번갈아 나오면 그때 통합을 다시 검토한다.
+5. `docs/`의 나머지 문서는 Codex 시절 기록이다. 현재 상태의 기준은 이 파일이다.
 
 ## 작업 기록
 
@@ -81,3 +81,15 @@ npm run qa                  # 공개 경계·GA4·정적·내비게이션 (112�
 - 날짜: 수정한 레퍼런스 4개, Pumps 허브, About의 lastmod를 2026-12-23으로.
 - 확인: `generate` 재현, 계산 1021개, `qa` 112페이지 통과. 브라우저 224회 렌더(112×390/1280) + 도구 59개 계산 실행에서 가로 넘침·스크립트 오류 0.
 - 기록 정리: 이 파일을 새로 쓰고 Codex 원본은 `docs/handover-history-codex.md`로 이동. README의 현재 상태 문단도 다시 씀.
+
+### 2026-12-23 (2차) — 남은 항목 전부 처리
+
+- **도구 설명 중복 제거**: 도구 51개가 "입력"과 "결과 해석"에 똑같은 문단을 쓰고 있었다. 입력 목록은 폼에서 자동 생성, 해석은 도구마다 실제 판정 기준에 맞춰 새로 작성. 수질 실험실 4개와 강우 4개도 공통 문단을 개별 내용으로 교체. 고유 문장 비율이 가장 낮은 페이지가 45% → 66% 안팎.
+- **비슷한 페이지 구분**: 절감 계산기 3개와 RO 계산기 3개에 "어떤 도구를 쓸지" 안내와 상호 링크. 저압 도구와 가이드도 서로 역할을 명시.
+- **가이드 5개 보강**: 저수압 진단, 스프링클러 저압, 저장 탱크, 세차 계량, 압력탱크에 판단표와 계산표 추가. 숫자는 따로 계산해 확인.
+- **화면 수정**: 점적관수·강수율 계산기에서 선택한 모드에 필요한 칸만 표시(전에는 안 쓰는 칸이 비어 있어도 오류). 유량 시험의 반복 측정값이 미국 단위에서도 L/min로 나오던 것 수정. 강수율·침투율 라벨에 "per hour", 이미터 유량 라벨에 L/h 명시.
+- **홈 화면 숫자**: 도구 55 / 가이드 21 / 레퍼런스 13으로 남아 있던 것을 실제 개수(59/22/14)로. 이제 자동 계산.
+- **외부 링크**: 죽은 링크 2개 교체(SFPUC 그레이워터 매뉴얼 → Marin County 사본, DOE PSAT 매뉴얼 → DOE 펌프 시스템 소스북). 이전된 주소 2개 갱신(Hunter, Thermo Fisher).
+- **404 페이지** 추가. 전에는 GitHub 기본 오류 화면이 나왔다.
+- 붙어 있던 글자(`are1,2`, `gives96%` 등) 정리.
+- 확인: 계산 검증 8개 스크립트, `qa` 112페이지, 390/1280px 렌더링과 도구 59개 계산, 모드 전환·초기화 동작.

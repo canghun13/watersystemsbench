@@ -20,7 +20,7 @@ const ga4 = `<!-- Google tag (gtag.js) -->
 
 const sources = {
   doe: ["U.S. Department of Energy — Pump Systems", "https://www.energy.gov/cmei/ito/pump-systems"],
-  doeManual: ["U.S. Department of Energy — Pumping System Assessment Tool User’s Manual", "https://www.energy.gov/eere/iedo/articles/pumping-system-assessment-tool-user-manual"],
+  doeManual: ["U.S. Department of Energy — Improving Pumping System Performance: A Sourcebook for Industry", "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf"],
   hiFaq: ["Hydraulic Institute — Pump FAQs", "https://www.pumps.org/resources/pump-faqs/"],
   hiCurve: ["Hydraulic Institute — Combined Pump & System Curves", "https://datatool.pumps.org/pump-fundamentals/combined"],
   hiNpsh: ["Hydraulic Institute — Pump Principles and NPSH", "https://datatool.pumps.org/pump-fundamentals/pump-principles"],
@@ -44,7 +44,7 @@ const sources = {
   ,nrcsIrrigation: ["USDA NRCS — Irrigation Guide, Chapter 6", "https://directives.nrcs.usda.gov/sites/default/files2/1712932413/25695.pdf"]
   ,faoScheduling: ["FAO — Irrigation Scheduling", "https://www.fao.org/4/T7202E/t7202e06.htm"]
   ,epaWatersense: ["U.S. EPA WaterSense — Sprinkler Spruce-Up", "https://www.epa.gov/watersense/sprinkler-spruce-up"]
-  ,hunter: ["Hunter Industries — Irrigation Technical Manual", "https://www.hunterindustries.com/sites/default/files/BR_IrrigationTechManual_dom.pdf"]
+  ,hunter: ["Hunter Industries — Irrigation Technical Manual", "https://www.hunterirrigation.com/sites/default/files/BR_IrrigationTechManual_dom.pdf"]
   ,rainBird: ["Rain Bird — Irrigation Design Manual", "https://www.rainbird.com/sites/default/files/media/documents/2018-02/IrrigationDesignManual.pdf"]
   ,okState: ["Oklahoma State University Extension — Managing Pressure in Home Irrigation", "https://extension.okstate.edu/fact-sheets/managing-pressure-in-the-home-irrigation-system"]
   ,epaPrivateWells: ["U.S. EPA — Protect Your Home’s Water", "https://www.epa.gov/privatewells/protect-your-homes-water"]
@@ -59,7 +59,7 @@ const sources = {
   ,nsfListings: ["NSF — Official Drinking Water Treatment Unit Listings", "https://info.nsf.org/Certified/dwtu/listings.asp"]
   ,whoDrinking: ["World Health Organization — Guidelines for Drinking-water Quality", "https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/water-safety-and-quality/drinking-water-quality-guidelines"]
   ,usgsWaterQuality: ["U.S. Geological Survey — Water Science Glossary", "https://www.usgs.gov/water-science-school/science/water-science-glossary"]
-  ,sfGreywater: ["San Francisco Public Utilities Commission — Graywater Design Manual", "https://www.sfpuc.gov/documents/graywater-design-manual"]
+  ,sfGreywater: ["San Francisco Graywater Design Manual — copy hosted by Marin County", "https://www.marincounty.gov/departments/cda/env-health-svcs/prgm-graywater/design-manual"]
   ,waGreywater: ["Washington State Department of Health — Greywater Reuse", "https://doh.wa.gov/community-and-environment/wastewater-management/greywater-reuse"]
   ,epaWaterBudget: ["U.S. EPA WaterSense — Water Budget Tool", "https://www.epa.gov/watersense/water-budget-tool"]
   ,epaNewr: ["U.S. EPA — Non-potable Environmental and Economic Water Reuse Calculator Methods", "https://www.epa.gov/sites/default/files/widgets/newr-calculator/resources.html"]
@@ -1718,6 +1718,12 @@ ${pages.map((page) => `  <url><loc>${domain}${page.path}</loc><lastmod>${page.da
 </urlset>
 `;
 await writeFile(join(root, "sitemap.xml"), sitemap, "utf8");
+// GitHub Pages serves this file for unknown addresses. It is not a public route: no sitemap entry, no canonical, noindex.
+const notFound = pageTemplate({
+  path: "/404.html", title: "Page not found | Water Systems Bench", h1: "Page not found", description: "This address does not exist on Water Systems Bench. Continue from the tools, guides or reference lists.", schemaType: "WebPage", crumbs: [["Home", "/"], ["Page not found", "/404.html"]],
+  body: `${hero("Error 404", "Page not found", "This address does not exist or has moved. The lists below cover every tool, guide and reference on the site.", "If a link on this site brought you here, please report it so it can be fixed.", '<div class="hero-actions"><a class="button" href="/tools/">Find a tool</a><a class="button secondary" href="/contact/">Report a broken link</a></div>')}<section class="section"><h2>Continue from here</h2>${cardGrid([["/tools/", "Tools", "Calculators, planners, checkers and troubleshooters."], ["/guides/", "Guides", "Step-by-step field procedures."], ["/reference/", "Reference", "Conversions, pipe data, formulas and terms."]])}</section>`
+}).replace('content="index,follow"', 'content="noindex"').replace(/\s*<link rel="canonical"[^>]*>/, "");
+await writeFile(join(root, "404.html"), notFound, "utf8");
 await writeFile(join(root, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${domain}/sitemap.xml\n`, "utf8");
 await writeFile(join(root, "llms.txt"), `# Water Systems Bench
 

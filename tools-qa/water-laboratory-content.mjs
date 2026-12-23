@@ -19,7 +19,7 @@ export function createLabPages({ hero, cardGrid, sourceList, related, toolLayout
     solids: ["U.S. EPA — Methods for Chemical Analysis of Water and Wastes (160.2 / 160.4)", "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=30000Q10.TXT"],
     qc: ["USGS — Design, Analysis, and Interpretation of Field Quality-Control Data", "https://pubs.usgs.gov/tm/04/c04/pdf/tm4c4.pdf"],
     rpd: ["U.S. EPA — Duplicate Relative Percent Difference definition", "https://archive.epa.gov/enviro/html/icr/web/html/toxrpd.html"],
-    spike: ["Thermo Fisher Scientific — Why and How to Matrix Spike", "https://assets.thermofisher.com/TFS-Assets/LPD/Product-Information/Why-How-Matrix-Spike-ST-MATSPIKE-EN.pdf"]
+    spike: ["Thermo Fisher Scientific — Why and How to Matrix Spike", "https://documents.thermofisher.com/TFS-Assets/LPD/Product-Information/Why-How-Matrix-Spike-ST-MATSPIKE-EN.pdf"]
   };
   const field = (name, label, value, extra = "", hint = "") => `<div class="field"><label for="${name}">${label}</label><input id="${name}" name="${name}" type="number" step="any" value="${value}" data-label="${escape(label)}" ${extra}>${hint ? `<span class="hint">${hint}</span>` : ""}</div>`;
   const select = (name, label, opts) => `<div class="field"><label for="${name}">${label}</label><select id="${name}" name="${name}">${opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select></div>`;
