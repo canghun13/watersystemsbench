@@ -24,24 +24,25 @@ Codex가 2026-07-29 ~ 2026-12-01에 남긴 원본 기록은 손대지 않고 `do
 
 필요하면 따르되 절대 규칙으로 취급하지 않는다: 공개 변경 전 `docs/`에 계약 문서 작성, 점수표(검색30/순위20/가치20/공백15/ROI15)와 Gate A–G, 자동화(예약 작업) 만들지 않기, QA 중 GA 요청 차단, 과거 QA 결과 JSON 덮어쓰지 않기.
 
-## 현재 상태 (2026-12-23 기준)
+## 현재 상태 (2026-12-28 기준)
 
-- 공개 페이지 118개: 기본 7 (홈, Tools/Guides/Reference 목록, About, Contact, Privacy), 시스템 허브 10, 도구 61, 가이드 22, 레퍼런스 18
+- 공개 페이지 122개: 기본 7 (홈, Tools/Guides/Reference 목록, About, Contact, Privacy), 시스템 허브 10, 도구 63, 가이드 22, 레퍼런스 20
 - 워크플로 10개: Pumps·Pressure·Pipe / Wells·Storage·Rainwater / Irrigation·Sprinkler / Water Treatment·Quality / Greywater Reuse / Vehicle Wash Reclaim / Metal Finishing Rinse Water / Monitoring Well Sampling / Water Laboratory QA / Rainfall Records
-- 모든 페이지: 자기 자신을 가리키는 canonical, `index,follow`, 고유 title·description, JSON-LD, 빵부스러기. `robots.txt`는 전체 허용, `sitemap.xml` 118개 = 실제 페이지와 일치.
+- 모든 페이지: 자기 자신을 가리키는 canonical, `index,follow`, 고유 title·description, JSON-LD, 빵부스러기. `robots.txt`는 전체 허용, `sitemap.xml` 122개 = 실제 페이지와 일치.
 - 배포 제외 경계: `_config.yml`의 `exclude`로 `docs/`, `tools-qa/`, `handover.md`, `README.md`, `package*.json`은 사이트에 올라가지 않는다.
 
 ## 사이트 구조와 수정 방법
 
 **HTML을 직접 고치지 않는다.** 모든 공개 HTML·`sitemap.xml`·`robots.txt`는 생성기 출력이다.
 
-- 생성기: `tools-qa/generate-site.mjs` (+ `water-laboratory-content.mjs`, `rainfall-records-content.mjs`, `matrix-spike-batch-content.mjs`, `long-tail-content.mjs`)
+- 생성기: `tools-qa/generate-site.mjs` (+ `water-laboratory-content.mjs`, `rainfall-records-content.mjs`, `matrix-spike-batch-content.mjs`, `long-tail-content.mjs`, `pressure-storage-content.mjs`, `page-tables.mjs`)
   - 페이지 목록은 파일 끝의 `pages` 배열. 도구는 `toolData`, 가이드는 `guideData`, 레퍼런스는 `referenceData`.
   - 페이지를 고치면 그 페이지의 `dateModified`(도구는 `modified`, 레퍼런스는 `modified`)와 화면 표시용 `reviewed`도 같이 올린다. sitemap `lastmod`가 여기서 나온다.
   - title이 65자를 넘으면 `documentTitle()`이 " | Water Systems Bench"를 자동으로 뗀다.
 - 계산 엔진: `assets/js/tools/*.js` (각 파일이 `compute...` 함수를 export, 화면 코드는 같은 파일 아래쪽). 공통: `assets/js/form-utils.js`, `assets/js/unit-conversions.js`.
 - 도구 페이지 본문: "Inputs" 목록은 생성기의 `toolInputs()`가 폼에서 자동으로 만든다. "How to interpret the result"는 `tools-qa/tool-page-notes.mjs`에 도구별로 쓴다(없으면 생성이 실패한다). 수질 실험실·강우 도구는 각자의 content 파일에 있다. 엔진의 기준값이나 판정 문구를 바꾸면 이 설명도 같이 고친다.
-- 도구 페이지의 검토일은 생성기의 `toolReviewed`/`toolModified` 한 곳에서 정한다.
+- 도구 페이지의 기본 검토일은 생성기의 `toolReviewed`/`toolModified`다. 일부 페이지만 고쳤을 때는 `latest` 집합과 `reviewedOn`/`modifiedOn`이 그 페이지 날짜만 올린다. 다음에 또 일부만 고치면 여기에 날짜 단계를 하나 더 둔다.
+- 페이지별 조회표는 `tools-qa/page-tables.mjs`에 slug로 넣는다(값은 코드로 계산). 관련 링크 추가는 `pressure-storage-content.mjs`의 `extraRelated`에 넣으면 중복 없이 붙는다.
 - 단위가 시간당 값이면 라벨에 "per hour"를 쓴다. `rainfall` 단위 표시는 mm/in로만 나오기 때문이다.
 - `404.html`도 생성기가 만든다. noindex이고 sitemap에 넣지 않는다.
 - 페이지를 추가하면 개수를 같이 올린다: 생성기의 `pages.length`, `qa.mjs`, `publish-boundary-qa.mjs`, `navigation-qa.mjs`, `analytics-qa.mjs`, README, `llms.txt`(수동 파일).
@@ -51,12 +52,12 @@ Codex가 2026-07-29 ~ 2026-12-01에 남긴 원본 기록은 손대지 않고 `do
 
 ```bash
 npm run generate            # 생성 후 git diff로 의도한 파일만 바뀌었는지 확인
-npm run verify:calculations # 계산 검증 (현재 1053개)
-npm run qa                  # 공개 경계·GA4·정적·내비게이션 (118페이지)
+npm run verify:calculations # 계산 검증 (현재 1078개)
+npm run qa                  # 공개 경계·GA4·정적·내비게이션 (122페이지)
 ```
 
 - 생성기를 손대지 않은 깨끗한 상태에서 `npm run generate`를 돌리면 diff가 0이어야 한다.
-- 브라우저 확인: 저장소의 `npm run qa:browser`(`rainfall-records-browser-qa.mjs`, 112페이지×5폭)는 외부 배지 이미지를 불러와야 통과한다. Claude 작업 환경에서는 외부 사이트 접속이 막혀 이 러너가 홈 배지에서 실패한다. 대신 Playwright(Python)+`/usr/bin/google-chrome`로 118페이지를 390/1280px에서 열고, 61개 도구의 계산 버튼을 기본값으로 눌러 가로 넘침·오류를 확인한다.
+- 브라우저 확인: 저장소의 `npm run qa:browser`(`rainfall-records-browser-qa.mjs`, 112페이지×5폭)는 외부 배지 이미지를 불러와야 통과한다. Claude 작업 환경에서는 외부 사이트 접속이 막혀 이 러너가 홈 배지에서 실패한다. 대신 Playwright(Python)+`/usr/bin/google-chrome`로 122페이지를 390/1280px에서 열고, 63개 도구의 계산 버튼을 기본값으로 눌러 가로 넘침·오류를 확인한다.
 - Claude 환경에서는 셸로 watersystemsbench.com에 접속할 수 없다. 라이브 확인은 클라우드 브라우저나 WebFetch, 배포 확인은 GitHub Actions 페이지(`pages-build-deployment`)로 한다.
 - 커밋 → `git push origin main` → Actions 배포 성공 확인 → 라이브에서 바뀐 페이지 확인.
 
@@ -70,9 +71,13 @@ npm run qa                  # 공개 경계·GA4·정적·내비게이션 (118�
 
 ## 다음 주간 리뷰에서 볼 것
 
-- 2026-12-23 신규 6개가 색인·노출되는지. 특히 압력탱크 묶음(크기 계산기 / 프리차지 계산기 / 드로다운 차트 / 가이드)이 같은 검색어에서 번갈아 나오는지. 역할은 새 탱크 고르기 / 설치된 탱크 점검 / 표 조회 / 개념과 증상.
-- GSC 색인 수가 12-04 107개에서 12-15 이후 97개로 줄었다. 원인 URL은 받은 자료에 없다. 같은 날 도구 설명 중복을 없앴으니 다음 자료에서 회복 여부를 본다. "크롤링됨 - 미색인" 15개의 URL 목록이 오면 그 페이지부터 본다.
-- 다음 후보: 정속·인버터(VFD) 펌프용 압력탱크, 세대수별 저장탱크 크기, 염소 투입(GSC 285노출이나 평균 42위로 경쟁이 강함).
+- **미색인 15개 + 미발견 1개가 다시 크롤링됐는지.** 12-28 자료에서 전부 마지막 크롤링이 7~11월, 즉 12-23 개편 **이전**이다. 12-28에 고유 계산표와 내부 링크를 넣었다. 새 크롤링 뒤에도 미색인이면 그때 통합·개편을 검토한다. 크롤링 전에는 다시 손대지 않는다.
+  - pump-short-cycling-analyzer(11-15), vehicle-wash-reclaim-savings-calculator(11-15), ro-production-demand-planner(10-05), guides/complete-well-water-system-planning(09-27), reclaim-buffer-tank-simulator(08-11), greywater-supply-calculator(08-09), guides/read-water-test-report(08-01), sprinkler-low-pressure-troubleshooter(08-01), guides/measure-irrigation-flow-pressure(07-31), well-yield-demand-checker(07-31), pump-curve-duty-point-comparator(07-30), reference/hazen-williams-c-values(07-30), water-softener-sizing-calculator(07-30), irrigation-runtime-water-depth-planner(07-30), rainwater-tank-days-of-supply-simulator(07-29)
+  - 발견됨·미크롤링: ro-recovery-reject-water-calculator
+- 12-28 신규 4개(VFD 탱크, 부스터 압력용기, 저장탱크 크기표, HDPE 마찰손실표)의 색인·노출. 저장탱크 크기표와 storage-tank-sizing-planner, HDPE 표와 pipe-friction-loss-calculator가 같은 검색어에서 번갈아 나오는지.
+- 12-23 신규는 이미 노출 시작: baffling factors 12회(평균 7.7위), drawdown chart 7회, casing volume 3회, HP-to-flow 2회. 순위가 유지되는지.
+- GA4 직접 유입의 싱가포르 비중(381명 중 131명)은 사람이 아닐 가능성이 크다. 성과 판단은 검색 유입으로 한다.
+- 다음 후보: 염소 투입 세부 롱테일(우물·탱크 부피별 표, GSC 305노출·평균 41위), HDPE 표의 미국 규격(IPS DR) 판, 부스터 펌프 대수 제어. 욕실 수별 압력탱크 단독 페이지는 경쟁이 많아 만들지 않고 압력탱크 계산기에 절을 넣었다.
 
 ## 작업 기록
 
@@ -118,3 +123,13 @@ npm run qa                  # 공개 경계·GA4·정적·내비게이션 (118�
 - **보강**: 펌프 곡선 가이드(Bing 103노출 0클릭)에 "duty point 뜻 / 찾는 법 / 위치별 의미" 추가. 관련 기존 페이지 9곳에서 신규로 내부 링크. 허브 3개 갱신.
 - 신규 내용은 `tools-qa/long-tail-content.mjs`, 검증은 `verify-long-tail.mjs`(32개). 표 숫자는 계산 함수에서 생성. Amtrol 공개 수치와 6% 이내로 일치.
 - 확인: `qa` 118페이지, 계산 검증 9개 스크립트, 390/1280px 236회 렌더와 도구 61개 계산에서 문제 0.
+
+### 2026-12-28 — 주간 리뷰, 신규 4페이지와 미색인 페이지 보강
+
+- 자료: GSC 최근 28일(~12-26) 클릭 20 / 노출 2,432, 직전 28일 23 / 1,411. 미색인 "크롤링됨" 15개로 12-15 이후 변화 없음.
+- 신규: `/tools/vfd-constant-pressure-tank-calculator/`, `/tools/booster-pump-pressure-vessel-calculator/`, `/reference/water-storage-tank-size-chart/`, `/reference/hdpe-pipe-friction-loss-chart/`. 기존 압력탱크 계산기는 VFD를 제외한다고 적혀 있어 겹치지 않는다.
+- 차별점: VFD는 작은 누수에서 펌프가 다시 켜지는 간격, 부스터는 기존 용기로 생기는 시간당 기동 횟수를 거꾸로 계산, HDPE는 실제 내경 기준.
+- 보강: 미색인 15개와 RO 회수율에 페이지별 표·설명, 압력탱크 계산기에 "펌프 유량만 알 때" 표, 여과 계산기에 직경별 역세 유량표.
+- 내부 링크: 노출이 있는 페이지에서 신규·미색인 페이지로 연결(`extraRelated`).
+- 홈: 첫 버튼을 압력탱크 계산으로 바꾸고 자주 쓰는 도구 6개 구역 추가. 배지 영역은 그대로.
+- 검증: QA 4종, 계산 1078개(`verify-pressure-storage.mjs` 25개 추가), 122페이지 × 390/1280px 오류 0.

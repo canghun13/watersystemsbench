@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booster Pump Pressure Vessel Calculator | Water Systems Bench</title>
+  <meta name="description" content="Calculate booster pump pressure vessel size in litres or gallons from pump flow, cut-in and cut-out pressure and allowed starts per hour.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://watersystemsbench.com/tools/booster-pump-pressure-vessel-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Water Systems Bench">
+  <meta property="og:title" content="Booster Pump Pressure Vessel Calculator | Water Systems Bench">
+  <meta property="og:description" content="Calculate booster pump pressure vessel size in litres or gallons from pump flow, cut-in and cut-out pressure and allowed starts per hour.">
+  <meta property="og:url" content="https://watersystemsbench.com/tools/booster-pump-pressure-vessel-calculator/">
+  <meta property="og:image" content="https://watersystemsbench.com/assets/og.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/content.css">
+  <link rel="stylesheet" href="/assets/css/calculator.css">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7FB08YPX7C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7FB08YPX7C');
+</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://watersystemsbench.com/tools/booster-pump-pressure-vessel-calculator/#application","name":"Booster Pump Pressure Vessel Calculator","description":"Calculate booster pump pressure vessel size in litres or gallons from pump flow, cut-in and cut-out pressure and allowed starts per hour.","url":"https://watersystemsbench.com/tools/booster-pump-pressure-vessel-calculator/","applicationCategory":"EngineeringApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript"},{"@type":"BreadcrumbList","@id":"https://watersystemsbench.com/tools/booster-pump-pressure-vessel-calculator/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://watersystemsbench.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://watersystemsbench.com/tools/"},{"@type":"ListItem","position":3,"name":"Booster Pump Pressure Vessel Calculator","item":"https://watersystemsbench.com/tools/booster-pump-pressure-vessel-calculator/"}]}]}</script>
+  <script type="module" src="/assets/js/partials.js"></script>
+  <script type="module" src="/assets/js/main.js"></script>
+  <script type="module" src="/assets/js/tools/booster-pressure-vessel.js"></script>
+</head>
+<body>
+  <div data-header-slot></div>
+  <main id="main-content">
+    <div class="page-shell">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Tools</a></li><li><span aria-current="page">Booster Pump Pressure Vessel Calculator</span></li></ol></nav>
+      <header class="hero compact"><div><p class="eyebrow">Wells, storage & rainwater / Calculator</p><h1>Booster Pump Pressure Vessel Calculator</h1><p class="lede">Calculate booster pump pressure vessel size in litres or gallons from pump flow, cut-in and cut-out pressure and allowed starts per hour.</p></div><p class="hero-note">Preliminary planning output only. Use measured data where possible and verify manufacturer and jurisdiction-specific requirements.</p></header>
+  <p class="meta-line">Last reviewed: December 28, 2026 · SI first · US customary supported</p>
+  <div class="tool-layout"><section class="instrument-panel"><div class="panel-heading"><h2>Bench inputs</h2><span class="panel-code">INPUT / SET</span></div><form data-tool-form="booster-vessel"><div class="field full"><label for="unitSystem">Unit system</label><select id="unitSystem" name="unitSystem" data-unit-system><option value="SI">SI — metric</option><option value="US">US customary</option></select></div><div class="field-grid"><div class="field "><label for="pumpFlow">Flow of the pump that cycles (<span data-unit-label="flow"></span>)</label><input id="pumpFlow" name="pumpFlow" data-label="Flow of the pump that cycles" type="number" value="100" data-unit-kind="flow" step="any" required><span class="hint">1 m³/h = 16.7 L/min.</span></div><div class="field "><label for="cutIn">Cut-in pressure (<span data-unit-label="pressure"></span>)</label><input id="cutIn" name="cutIn" data-label="Cut-in pressure" type="number" value="300" data-unit-kind="pressure" step="any" required><span class="hint">1 bar = 100 kPa.</span></div><div class="field "><label for="cutOut">Cut-out pressure (<span data-unit-label="pressure"></span>)</label><input id="cutOut" name="cutOut" data-label="Cut-out pressure" type="number" value="450" data-unit-kind="pressure" step="any" required></div><div class="field "><label for="startsPerHour">Allowed starts per hour</label><input id="startsPerHour" name="startsPerHour" data-label="Allowed starts per hour" type="number" value="20"  step="any" required></div><div class="field "><label for="prechargeFactor">Precharge factor k</label><input id="prechargeFactor" name="prechargeFactor" data-label="Precharge factor k" type="number" value="0.9"  step="any" required><span class="hint">0.9 of cut-in is common for on/off sets.</span></div><div class="field "><label for="vesselVolume">Optional vessel to check (<span data-unit-label="volume"></span>)</label><input id="vesselVolume" name="vesselVolume" data-label="Optional vessel to check" type="number" value="" data-unit-kind="volume" step="any" ></div></div><p class="form-error" data-form-error role="alert"></p><div class="button-row"><button class="button" type="submit">Size vessel</button><button class="button secondary" type="reset">Reset</button></div></form></section><section class="result-panel" aria-label="Result">
+    <div class="panel-heading"><h2>Operating report</h2><span class="panel-code">RESULT / LIVE</span></div>
+    <div class="result-empty"><p>Enter the known values, then calculate to build a result summary.</p></div>
+    <div class="result-report" aria-live="polite" hidden>
+      <div class="primary-reading"><span class="reading-label"></span><span class="reading-value"></span></div>
+      <div class="result-block"><h3>Supporting calculations</h3><ul data-supporting></ul></div>
+      <div class="result-block"><h3>Interpretation</h3><p data-interpretation></p></div>
+      <p class="result-warning" data-warning></p>
+      <div class="result-actions"><button class="button small secondary" type="button" data-result-action data-copy-result disabled>Copy result</button><button class="button small secondary" type="button" data-result-action data-print-result disabled>Print result</button></div>
+    </div>
+  </section></div>
+  <div class="content-layout"><article class="article-body">
+    <h2>What this tool does</h2><p>Sizes a diaphragm vessel the way booster-set manufacturers do: from the number of motor starts allowed per hour. It also works in reverse and shows how many starts an existing vessel can cause.</p>
+    <h2>When to use it</h2><p>Use it for on/off booster pumps in buildings, irrigation and small networks. If your pump manual gives a minimum run time instead of a start limit, use the <a href="/tools/pressure-tank-sizing-calculator/">Pressure Tank Sizing Calculator</a>.</p>
+    <h2>Inputs and supported units</h2><p><strong>Values to enter</strong></p><ul><li>Flow of the pump that cycles (L/min or US GPM)</li><li>Cut-in pressure (kPa or psi)</li><li>Cut-out pressure (kPa or psi)</li><li>Allowed starts per hour</li><li>Precharge factor k</li></ul><p><strong>Optional, or needed only in some cases</strong></p><ul><li>Vessel to check (L or US gal)</li></ul><p>Switching between SI and US units converts the numbers already entered.</p>
+    <h2>Calculation or decision method</h2><div class="formula">V = 1000 × Q × (1 + P<sub>in</sub> + ΔP) / (4 × n × ΔP × k)</div><p>V in litres, Q in m³/h, pressures in bar gauge, n in starts per hour and k as the precharge factor. Grundfos publishes this form for its Hydro 1000 sets with k = 0.9 and ΔP = 1.5 bar.</p><p>The 4 comes from the worst case. A pump starts most often when demand is exactly half its flow. Many handbooks write the same formula as V = 250 × Q × (P<sub>out</sub> + 1) / (n × ΔP), which leaves out the precharge factor and gives a vessel about 10% smaller.</p><h2>Vessel size at 3.0 / 4.5 bar</h2><p>Litres, with precharge factor 0.9. Q is the flow of the pump that cycles.</p><div class="table-scroll" role="region" tabindex="0" aria-label="Booster pressure vessel volume by flow and starts per hour" style="--table-min-width: 560px"><table><thead><tr><th>Pump flow</th><th>10 starts/h</th><th>20 starts/h</th><th>30 starts/h</th><th>60 starts/h</th></tr></thead><tbody><tr><td>2 m³/h (9 GPM)</td><td>204 L</td><td>102 L</td><td>68 L</td><td>34 L</td></tr><tr><td>4 m³/h (18 GPM)</td><td>407 L</td><td>204 L</td><td>136 L</td><td>68 L</td></tr><tr><td>6 m³/h (26 GPM)</td><td>611 L</td><td>306 L</td><td>204 L</td><td>102 L</td></tr><tr><td>10 m³/h (44 GPM)</td><td>1,019 L</td><td>509 L</td><td>340 L</td><td>170 L</td></tr><tr><td>20 m³/h (88 GPM)</td><td>2,037 L</td><td>1,019 L</td><td>679 L</td><td>340 L</td></tr></tbody></table></div><p>Grundfos lists 30 to 100 starts per hour for motors up to 3 kW and 10 to 30 above that. Other motors have lower limits, so take the number from your own motor or control panel.</p>
+    <h2>How to interpret the result</h2><p>The result is a minimum for the worst case. Choose the next standard vessel size above it, or split the volume between two vessels with the same precharge. If the number looks unreasonable, check the pressure band first: halving the band roughly doubles the vessel.</p><p>Enter an existing vessel to see how many starts it can cause. If that figure is within your motor's limit but the pump still cycles faster, the vessel has probably lost its air charge or the pressure switch is set closer than you think.</p>
+    
+    <div class="worked-example"><h2>Worked example</h2><p>A 6 m³/h (100 L/min) pump cuts in at 3 bar and out at 4.5 bar, with 20 starts per hour allowed. The vessel must hold 306 L and delivers 75 L per cycle. If the band were only 0.2 bar, as in a 7.0/7.2 bar setting, the same pump would need about 3,417 L.</p></div>
+    <h2>Assumptions</h2><p>One pump cycles at a time with constant flow, air temperature is constant and atmospheric pressure is 1 bar.</p>
+    <h2>Limitations</h2><p>Alternating pumps share the starts, so each motor starts less often than the set. Variable-speed sets follow a different rule. Water-hammer protection and expansion vessels are separate calculations.</p>
+    <div class="notice"><strong>Safety and review boundary.</strong> A pressure vessel can fail violently if over-pressurized. Fit a relief valve and follow local pressure-equipment and inspection rules.</div>
+    <h2>Sources</h2><ul class="source-list"><li><a href="https://api.grundfos.com/literature/Grundfosliterature-722.pdf" rel="noopener noreferrer">Grundfos — Hydro 1000 data booklet, diaphragm tank selection</a></li><li><a href="https://www.damwotechengineering.com/files/Aquapack%201000b.pdf" rel="noopener noreferrer">Damwotech Aquapack 1000 — Diaphragm tank formula</a></li></ul>
+    <section aria-labelledby="related-heading"><h2 id="related-heading">Continue the workflow</h2><div class="related-grid"><a href="/tools/pressure-tank-sizing-calculator/">Pressure Tank Sizing Calculator<br><span class="meta-line">Open next →</span></a><a href="/tools/vfd-constant-pressure-tank-calculator/">VFD Constant Pressure Tank Calculator<br><span class="meta-line">Open next →</span></a><a href="/tools/pump-short-cycling-analyzer/">Pump Short-Cycling Analyzer<br><span class="meta-line">Open next →</span></a><a href="/tools/booster-pump-duty-point-estimator/">Booster Pump Duty Point Estimator<br><span class="meta-line">Open next →</span></a><a href="/systems/wells-storage-rainwater/">Parent wells and rainwater workflow<br><span class="meta-line">Open next →</span></a></div></section>
+  </article><aside class="sidebar"><h2>Bench sequence</h2><ul><li><a href="/systems/wells-storage-rainwater/">Wells, Storage & Rainwater workflow</a></li><li><a href="/guides/complete-well-water-system-planning/">Plan the connected source system</a></li><li><a href="/reference/water-demand-planning-factors/">Check demand factors</a></li><li><a href="/contact/">Report a content issue</a></li></ul></aside></div>
+    </div>
+  </main>
+  <div data-footer-slot></div>
+</body>
+</html>

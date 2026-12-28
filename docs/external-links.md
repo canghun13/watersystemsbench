@@ -94,3 +94,17 @@ PDF는 탭이 오류 제목 없이 열린 것까지만 확인했고 본문은 �
 - <https://epa.gov/system/files/documents/2022-02/disprof_bench_3rules_final_508.pdf>
 - <https://www.tceq.texas.gov/downloads/drinking-water/plan-technical-review/guidance/rg-559.pdf>
 - <https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-water-systems-permits/tracer-studies-and-contact-time.html>
+
+## 2026-12-28 확장에서 추가
+
+- <https://nationalwaterservice.com/wp-content/uploads/2019/05/Intellidrive.pdf>
+- <https://aquascience.net/mwdownloads/download/link/id/608>
+- <https://flintandwalling.com/wp-content/uploads/sites/2/2024/02/024983-VS-System-Instructions.pdf>
+- <https://api.grundfos.com/literature/Grundfosliterature-722.pdf> — 직접 열기 실패, 검색 결과 본문으로 공식 확인
+- <https://www.damwotechengineering.com/files/Aquapack%201000b.pdf>
+- <https://www.epa.gov/watersense/statistics-and-facts>
+- <https://www.who.int/docs/default-source/wash-documents/wash/infographic-domestic-water-quantity.pdf>
+- <https://interactive.spherestandards.org/>
+- <https://brandportal.uponor.com/m/20832399649c7390/original/PE100-2-page-factsheet_EN.pdf>
+- <https://www.pe100plus.com/PE-Pipes/Technical-guidance/model/Materials/diameter/What-range-of-pipe-diameters-is-available-i258.html>
+- <https://usepa.github.io/EPANET2.2/3_network_model.html>
